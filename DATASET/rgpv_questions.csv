@@ -1,0 +1,478 @@
+﻿paper_id,subject_code,year,half,split,q_no,part,marks,in_any_two,topic,subtopic,repeat_group,question
+BT103_Jun2022,BT-103,2022,H1,train,1,-,,0,grammar,reported_speech;subject_verb_agreement;punctuation;preposition;article;voice;error_correction,,"Do as directed: indirect speech, verb agreement, punctuation, preposition, article, change the voice, identify the error"
+BT103_Jun2022,BT-103,2022,H1,train,2,a,,0,communication,non_verbal,,What do you understand by non-verbal communication? Give examples.
+BT103_Jun2022,BT-103,2022,H1,train,2,b,,0,communication,process,,Explain briefly about the Process of communication.
+BT103_Jun2022,BT-103,2022,H1,train,3,a,,0,writing_skills,precis,,What points should be reminded while precising a paragraph?
+BT103_Jun2022,BT-103,2022,H1,train,3,b,,0,communication,barriers,,Discuss barriers to communication. What are the different ways to overcome barriers to communication?
+BT103_Jun2022,BT-103,2022,H1,train,4,a,,0,business_correspondence,covering_letter;resume,,Write a covering letter to be sent along with your Resume for the position of Management Trainee advertised by Bharath Dynamics Limited (address to General Manager HRD).
+BT103_Jun2022,BT-103,2022,H1,train,4,b,,0,reading_comprehension,improve_techniques,,What are the techniques for improve reading comprehension?
+BT103_Jun2022,BT-103,2022,H1,train,5,a,,0,reports,structure,,What are the essential parts of a report written in manuscript format? Explain each part.
+BT103_Jun2022,BT-103,2022,H1,train,5,b,,0,writing_skills,essay_types,,Explain types of essay writing with examples.
+BT103_Jun2022,BT-103,2022,H1,train,6,a,,0,reading_comprehension,sub_skills,,What are the sub skills of reading? Illustrate with examples.
+BT103_Jun2022,BT-103,2022,H1,train,6,b,,0,reports,technical_report,,Discuss the essential features of a technical report.
+BT103_Jun2022,BT-103,2022,H1,train,7,a,,0,business_correspondence,complaint_letter,,Write a letter of complaint to the Chief Medical Officer ABC Hospital Mumbai regarding poor medical services by the staff.
+BT103_Jun2022,BT-103,2022,H1,train,7,b,,0,business_correspondence,email,,Write an E-mail to your friend discussing on exam schedule.
+BT103_Jun2022,BT-103,2022,H1,train,8,a,,0,reports,accident_report,,Write a report on fire accident occurred in drug industry.
+BT103_Jun2022,BT-103,2022,H1,train,8,b,,0,communication,seven_cs,,What are 7 C's of communication? Explain.
+BT103_Nov2022,BT-103,2022,H2,train,1,-,,0,grammar,reported_speech;subject_verb_agreement;punctuation;preposition;article;voice;error_correction,,"Do as directed: direct speech, verb agreement, punctuation, preposition, article, change the voice, identify the error"
+BT103_Nov2022,BT-103,2022,H2,train,2,a,,0,communication,importance,,Write a note on significance of communication.
+BT103_Nov2022,BT-103,2022,H2,train,2,b,,0,communication,verbal_vs_nonverbal,,Mention the difference between verbal and non-verbal communication.
+BT103_Nov2022,BT-103,2022,H2,train,3,a,,0,communication,importance,,Write the importance of communication for technical students.
+BT103_Nov2022,BT-103,2022,H2,train,3,b,,0,communication,seven_cs,,Explain briefly 7 C's of Communication with examples.
+BT103_Nov2022,BT-103,2022,H2,train,4,a,,0,reports,features,,Write a note on features of a good report.
+BT103_Nov2022,BT-103,2022,H2,train,4,b,,0,reading_comprehension,improve_techniques,,Give some important points to improve reading comprehension skills.
+BT103_Nov2022,BT-103,2022,H2,train,5,a,,0,writing_skills,precis,,What is writing precisely and mention the various steps to be followed in writing precise?
+BT103_Nov2022,BT-103,2022,H2,train,5,b,,0,business_correspondence,email,,Explain the precautions that should be taken while writing an e-mail.
+BT103_Nov2022,BT-103,2022,H2,train,6,a,,0,writing_skills,essay_types,,Briefly explain the types of essay writing with examples.
+BT103_Nov2022,BT-103,2022,H2,train,6,b,,0,reports,lab_vs_progress,,Elucidate the difference between laboratory report and progress report.
+BT103_Nov2022,BT-103,2022,H2,train,7,a,,0,business_correspondence,business_letter,,Write the importance of business letter and explain parts and layout of business letters.
+BT103_Nov2022,BT-103,2022,H2,train,7,b,,0,business_correspondence,application_letter;resume,,Submit a letter of application along with your resume for the post of software engineer in HCL Bangalore.
+BT103_Nov2022,BT-103,2022,H2,train,8,a,,0,communication,barriers,,Explain what are the barriers to communication and how can we overcome them?
+BT103_Nov2022,BT-103,2022,H2,train,8,b,,0,business_correspondence,correspondence_types,,How many ways we could do business correspondence? Explain.
+BT103_Jun2023,BT-103,2023,H1,train,1,a,7,0,grammar,sentence_type,,"Identify sentences as Declarative, Interrogative, Exclamatory or Imperative."
+BT103_Jun2023,BT-103,2023,H1,train,1,b,7,0,grammar,article;reported_speech;verb_form;preposition;voice,,"As per instructions in brackets: articles, indirect speech, verb form, preposition, passive voice."
+BT103_Jun2023,BT-103,2023,H1,train,2,a,7,0,vocabulary,synonyms,,"Give the synonyms of the following words (Endure, Horror, Contribute, Notable...)."
+BT103_Jun2023,BT-103,2023,H1,train,2,b,7,0,vocabulary,prefix_suffix,,Put the words in brackets in the appropriate form (use prefixes or suffixes).
+BT103_Jun2023,BT-103,2023,H1,train,3,a,7,0,communication,seven_cs,,Describe the seven C's of effective Communication.
+BT103_Jun2023,BT-103,2023,H1,train,3,b,7,0,communication,barriers,,What are the barriers to communications? Describe the methods for overcoming the barriers to communication?
+BT103_Jun2023,BT-103,2023,H1,train,4,a,7,0,writing_skills,precis,,Write a short note on Precise writing and precis.
+BT103_Jun2023,BT-103,2023,H1,train,4,b,7,0,writing_skills,planning_drafting_editing,,What is drafting and editing in writing? What is the importance of drafting and editing your writing?
+BT103_Jun2023,BT-103,2023,H1,train,5,a,7,0,business_correspondence,business_letter,,Write the importance of Business Letters in detail.
+BT103_Jun2023,BT-103,2023,H1,train,5,b,7,0,business_correspondence,complaint_letter,,What is a letter of complaint? What are the characteristics of writing a letter of complaint?
+BT103_Jun2023,BT-103,2023,H1,train,6,a,7,0,reports,news_report,,What are the features of a news report? What are the elements and structure of news report?
+BT103_Jun2023,BT-103,2023,H1,train,6,b,7,0,communication,importance,,List five reasons why communication skills are important for you?
+BT103_Jun2023,BT-103,2023,H1,train,7,a,7,0,technical_writing,technical_definition,,Why is technical definition created? What are the elements of technical definition?
+BT103_Jun2023,BT-103,2023,H1,train,7,b,7,0,business_correspondence,complaint_letter,,You are Sneha. Write an application to the Sub-division officer (telephones) about the complaint of your telephone disorders.
+BT103_Jun2023,BT-103,2023,H1,train,8,a,7,1,reports,trouble_report,,Report of trouble
+BT103_Jun2023,BT-103,2023,H1,train,8,b,7,1,reports,features,,Features of writing a good Report
+BT103_Jun2023,BT-103,2023,H1,train,8,c,7,1,reports,progress_report,,Progress Report
+BT103_Jun2023,BT-103,2023,H1,train,8,d,7,1,business_correspondence,email;tender,,E-mail and Tender
+BT103_Dec2023,BT-103,2023,H2,train,1,a,7,0,grammar,voice;reported_speech,,As per direction in brackets: change into passive voice / indirect speech (7 sentences).
+BT103_Dec2023,BT-103,2023,H2,train,1,b,7,0,grammar,subject_verb_agreement,,Choose the correct form of the verb that agrees with the subject.
+BT103_Dec2023,BT-103,2023,H2,train,2,a,7,0,vocabulary,antonyms;synonyms,,"Write down the antonyms (Knowledge, better, regular...) and synonyms (Amazing, Begin, Clam...)."
+BT103_Dec2023,BT-103,2023,H2,train,2,b,7,0,comprehension_passage,robert_bruce_passage,,Read the Robert Bruce and the spider passage and answer the questions.
+BT103_Dec2023,BT-103,2023,H2,train,3,a,7,0,communication,process;one_way_two_way,,Describe the process/cycle of Communication. Give difference between one-way and two-way Communication.
+BT103_Dec2023,BT-103,2023,H2,train,3,b,7,0,communication,written_advantages,,Explain the advantages and disadvantages of written communication.
+BT103_Dec2023,BT-103,2023,H2,train,4,a,7,0,reports,lab_vs_progress,,Give difference between laboratory report and progress report.
+BT103_Dec2023,BT-103,2023,H2,train,4,b,7,0,writing_skills,planning_drafting_editing,,What do you mean by planning drafting and editing? What are the stages of planning drafting editing?
+BT103_Dec2023,BT-103,2023,H2,train,5,a,7,0,business_correspondence,resume,,Write the contents of a good resume in details.
+BT103_Dec2023,BT-103,2023,H2,train,5,b,7,0,business_correspondence,email,,What do CC and BCC mean? What are the basics of email? Explain.
+BT103_Dec2023,BT-103,2023,H2,train,6,a,7,0,business_correspondence,tender,,Draft a tender notice for construction of a workshop building of a new polytechnic costing Rs. 80 lakhs.
+BT103_Dec2023,BT-103,2023,H2,train,6,b,7,0,business_correspondence,quotation,,Give the difference between calling quotation and sending quotation in detail.
+BT103_Dec2023,BT-103,2023,H2,train,7,a,7,0,technical_writing,technical_definition;technical_description,,What is technical definition and technical description? What are technical definition terms? Explain.
+BT103_Dec2023,BT-103,2023,H2,train,7,b,7,0,reports,structure,,What is report writing? What are the structural features of report writing?
+BT103_Dec2023,BT-103,2023,H2,train,8,a,7,1,communication,non_verbal,,Non verbal Communication
+BT103_Dec2023,BT-103,2023,H2,train,8,b,7,1,business_correspondence,complaint_letter,,Complaint
+BT103_Dec2023,BT-103,2023,H2,train,8,c,7,1,reports,lab_report,,Laboratory Report
+BT103_Dec2023,BT-103,2023,H2,train,8,d,7,1,writing_skills,precis,,Precise Writing
+BT103_Jun2024,BT-103,2024,H1,train,1,a,7,0,grammar,sentence_type,,"Determine whether each statement is imperative, declarative, interrogative or exclamatory."
+BT103_Jun2024,BT-103,2024,H1,train,1,b,7,0,grammar,subject_verb_agreement;article;preposition,,"As instructed in the brackets respond: was/were, article, is/are, know/knows, debates/debate, through/in."
+BT103_Jun2024,BT-103,2024,H1,train,2,a,7,0,vocabulary,synonyms;antonyms,,What is the synonyms and antonyms give five examples?
+BT103_Jun2024,BT-103,2024,H1,train,2,b,7,0,vocabulary,prefix_suffix,,What is the difference between a prefix and a suffix? Give examples.
+BT103_Jun2024,BT-103,2024,H1,train,3,a,7,0,communication,importance,,What is the importance of communication to students? Explain.
+BT103_Jun2024,BT-103,2024,H1,train,3,b,7,0,communication,barriers,,What obstacles exist in the way of communication? Explain the strategies for getting through the obstacles to communication.
+BT103_Jun2024,BT-103,2024,H1,train,4,a,7,0,writing_skills,precis,,Write a brief essay about precis and precise writing.
+BT103_Jun2024,BT-103,2024,H1,train,4,b,7,0,reports,progress_report,,What is the main purpose of progress report? Explain it.
+BT103_Jun2024,BT-103,2024,H1,train,5,a,7,0,business_correspondence,business_letter,,Write a detailed essay about the significance of business letters.
+BT103_Jun2024,BT-103,2024,H1,train,5,b,7,0,business_correspondence,tender,,What is the difference between limited and open tender? Describe.
+BT103_Jun2024,BT-103,2024,H1,train,6,a,7,0,reports,news_report,,Which characteristics distinguish a news report? What components and formats make up a news report?
+BT103_Jun2024,BT-103,2024,H1,train,6,b,7,0,communication,importance,,Provide five reasons why you believe that effective communication is essential.
+BT103_Jun2024,BT-103,2024,H1,train,7,a,7,0,technical_writing,technical_definition,,What motivates the creation of technical definitions? What comprise a technical definition?
+BT103_Jun2024,BT-103,2024,H1,train,7,b,7,0,business_correspondence,enquiry_letter,,"Write a letter to enquire about a Spanish learning course (details, fees, duration) from institute Learn a Language; sign as Kritika/Kartik."
+BT103_Jun2024,BT-103,2024,H1,train,8,a,7,1,reports,trouble_report,,Trouble report
+BT103_Jun2024,BT-103,2024,H1,train,8,b,7,1,business_correspondence,resume,,Guidelines for writing resume
+BT103_Jun2024,BT-103,2024,H1,train,8,c,7,1,writing_skills,planning_drafting_editing,,Drafting and Editing
+BT103_Jun2024,BT-103,2024,H1,train,8,d,7,1,reports,structure,,Structure of a formal report
+BT103_Dec2024,BT-103,2024,H2,train,1,a,7,0,grammar,voice,,Change the below sentences from Passive voice to Active voice (7 sentences).
+BT103_Dec2024,BT-103,2024,H2,train,1,b,7,0,grammar,subject_verb_agreement;tenses,,Select the verb tense that corresponds with the subject correctly.
+BT103_Dec2024,BT-103,2024,H2,train,2,a,7,0,vocabulary,prefix_suffix,,Add the correct prefix or suffix to the word in parenthesis to complete the sentences.
+BT103_Dec2024,BT-103,2024,H2,train,2,b,7,0,vocabulary,antonyms,,"Write the antonyms of: Enormous, Exodus, Mortal, Ignorant, Occupied, Abounds, Feasibility."
+BT103_Dec2024,BT-103,2024,H2,train,3,a,7,0,communication,written_advantages,,Describe the benefits and drawbacks of written communication.
+BT103_Dec2024,BT-103,2024,H2,train,3,b,7,0,communication,process;one_way_two_way,,Explain the communication cycle and process. What makes one-way and two-way communication different?
+BT103_Dec2024,BT-103,2024,H2,train,4,a,7,0,writing_skills,planning_drafting_editing,,"What is planning, drafting and editing? Explain in details."
+BT103_Dec2024,BT-103,2024,H2,train,4,b,7,0,reports,lab_report,,What is the introduction of a lab report? How to write a lab report?
+BT103_Dec2024,BT-103,2024,H2,train,5,a,7,0,communication,verbal_vs_nonverbal,,Give difference between verbal and non-verbal communication.
+BT103_Dec2024,BT-103,2024,H2,train,5,b,7,0,business_correspondence,tender,,What are Tender issues? Why is tender needed? Give answer.
+BT103_Dec2024,BT-103,2024,H2,train,6,a,7,0,reading_comprehension,importance_and_improve,,Why reading comprehension is important? How to improve comprehension?
+BT103_Dec2024,BT-103,2024,H2,train,6,b,7,0,grammar,sentence_structure,,What is the most common sentence structure? What are the elements of a sentence? Write.
+BT103_Dec2024,BT-103,2024,H2,train,7,a,7,0,reports,trouble_report;structure,,How do you write a trouble report? Explain the structure of a report and its purpose.
+BT103_Dec2024,BT-103,2024,H2,train,7,b,7,0,business_correspondence,complaint_letter,,Write a letter describing your unsatisfactory stay at hotel Ashoka & Co Dehradun with relevant suggestions (Vivan/Priyal Joshi).
+BT103_Dec2024,BT-103,2024,H2,train,8,a,7,1,writing_skills,precis,,Precise writing
+BT103_Dec2024,BT-103,2024,H2,train,8,b,7,1,business_correspondence,resume,,Guidelines for writing Resume
+BT103_Dec2024,BT-103,2024,H2,train,8,c,7,1,business_correspondence,quotation,,Calling Quotation
+BT103_Dec2024,BT-103,2024,H2,train,8,d,7,1,technical_writing,technical_description,,Technical Description
+BT103_Jun2025,BT-103,2025,H1,train,1,a,7,0,grammar,voice,,Change the following sentences into active voice or into passive voice (7 sentences).
+BT103_Jun2025,BT-103,2025,H1,train,1,b,7,0,grammar,verb_form,,"Add the correct prefix or suffix to the word in parenthesis (items are verb-form choices: pay/paid, run/runs, cut/cutting, go/goes, work/works, went, wrote)."
+BT103_Jun2025,BT-103,2025,H1,train,2,a,7,0,vocabulary,prefix_suffix,,Fill in the blanks with right prefix/suffix.
+BT103_Jun2025,BT-103,2025,H1,train,2,b,7,0,vocabulary,antonyms,,"Write antonyms of: Before, Poor, Short, Tight, Noisy, Tidy, Dead."
+BT103_Jun2025,BT-103,2025,H1,train,3,a,7,0,communication,process,,"Define communication, explain process of communication."
+BT103_Jun2025,BT-103,2025,H1,train,3,b,7,0,communication,written_vs_oral,,How written communication is better than oral communication?
+BT103_Jun2025,BT-103,2025,H1,train,4,a,7,0,writing_skills,paragraph,,Write a paragraph on disadvantages of Social Media.
+BT103_Jun2025,BT-103,2025,H1,train,4,b,7,0,writing_skills,precis,,Write a precis of the given passage on punctuality.
+BT103_Jun2025,BT-103,2025,H1,train,5,a,7,0,business_correspondence,business_letter,,Write different qualities of a good business letter.
+BT103_Jun2025,BT-103,2025,H1,train,5,b,7,0,business_correspondence,application_letter;resume,,Draft a job application letter with resume for a suitable post as advertised in a newspaper.
+BT103_Jun2025,BT-103,2025,H1,train,6,a,7,0,business_correspondence,email,,"You are Mohan, Junior Software Developer at Innovative Software Developer, Andheri East Mumbai: write an email to your HR Manager to grant sick leave for a week."
+BT103_Jun2025,BT-103,2025,H1,train,6,b,7,0,communication,body_language,,Explain importance of body language and gestures in the process of communication.
+BT103_Jun2025,BT-103,2025,H1,train,7,a,7,0,communication,barriers,,Define barriers of communication. Explain any two barriers of communication.
+BT103_Jun2025,BT-103,2025,H1,train,7,b,7,0,communication,effective,,How to make communication effective?
+BT103_Jun2025,BT-103,2025,H1,train,8,a,7,1,business_correspondence,email,,Email etiquette
+BT103_Jun2025,BT-103,2025,H1,train,8,b,7,1,communication,oral_disadvantages,,Disadvantages of oral communication
+BT103_Jun2025,BT-103,2025,H1,train,8,c,7,1,business_correspondence,business_letter,,Parts and layout of business letter
+BT103_Jun2025,BT-103,2025,H1,train,8,d,7,1,reading_comprehension,sq3r,,"SQ3R, reading technique"
+BT103_Dec2025,BT-103,2025,H2,train,1,a,,0,grammar,subject_verb_agreement,,Explain subject-verb agreement with suitable examples.
+BT103_Dec2025,BT-103,2025,H2,train,1,b,,0,grammar,article,,Explain the correct use of articles with suitable examples.
+BT103_Dec2025,BT-103,2025,H2,train,2,a,,0,grammar,reported_speech,,Explain reported speech with suitable examples.
+BT103_Dec2025,BT-103,2025,H2,train,2,b,,0,grammar,voice,,Differentiate between active and passive voice with illustrations.
+BT103_Dec2025,BT-103,2025,H2,train,3,a,,0,vocabulary,prefix_suffix,,Explain prefixes and suffixes used in English vocabulary with five examples for each.
+BT103_Dec2025,BT-103,2025,H2,train,3,b,,0,vocabulary,synonyms;antonyms,,Write short notes on synonyms and antonyms and write five examples for each.
+BT103_Dec2025,BT-103,2025,H2,train,4,a,,0,reading_comprehension,definition,,What is reading comprehension?
+BT103_Dec2025,BT-103,2025,H2,train,4,b,,0,reading_comprehension,improve_techniques,,Explain methods to improve reading comprehension skills.
+BT103_Dec2025,BT-103,2025,H2,train,5,a,,0,communication,importance,,Define communication and discuss its importance for technical students.
+BT103_Dec2025,BT-103,2025,H2,train,5,b,,0,communication,process,,Explain the process of communication with a neat diagram.
+BT103_Dec2025,BT-103,2025,H2,train,6,a,,0,communication,non_verbal,,Explain non-verbal communication with examples.
+BT103_Dec2025,BT-103,2025,H2,train,6,b,,0,communication,barriers,,Discuss barriers to communication and methods to overcome them.
+BT103_Dec2025,BT-103,2025,H2,train,7,a,,0,writing_skills,planning_drafting_editing,,"Explain the steps involved in planning, drafting and editing."
+BT103_Dec2025,BT-103,2025,H2,train,7,b,,0,writing_skills,precis;technical_description,,Write a short note on precis writing or technical description (either/or inside the part).
+BT103_Dec2025,BT-103,2025,H2,train,8,a,,0,reports,structure,,Explain the structure of a formal report.
+BT103_Dec2025,BT-103,2025,H2,train,8,b,,0,business_correspondence,resume;business_letter,,Write short notes on resume writing and business letters.
+BT103_Jun2026,BT-103,2026,H1,test,1,a,7,0,grammar,sentence_type,,"Classify the following sentences according to their type: Declarative, Interrogative, Imperative, Exclamatory."
+BT103_Jun2026,BT-103,2026,H1,test,1,b,7,0,grammar,subject_verb_agreement,,Choose the correct verb from the options given in brackets to complete each sentence.
+BT103_Jun2026,BT-103,2026,H1,test,2,a,7,0,comprehension_passage,communication_skills_passage,,"Read the passage on communication skills and answer the questions (main idea, title, antonyms, find words)."
+BT103_Jun2026,BT-103,2026,H1,test,2,b,7,0,vocabulary,synonyms,,"Write the synonyms of: Accurate, Bright, Brilliant, Friendly, Essential, Support, Rapid."
+BT103_Jun2026,BT-103,2026,H1,test,3,a,7,0,communication,seven_cs,,Discuss the principles of the Seven C's of Effective Communication.
+BT103_Jun2026,BT-103,2026,H1,test,3,b,7,0,communication,written_advantages,,"Describe the importance, advantages and disadvantages of written communication."
+BT103_Jun2026,BT-103,2026,H1,test,4,a,7,0,writing_skills,precis,,Explain the concepts of Precise Writing and Precis Writing.
+BT103_Jun2026,BT-103,2026,H1,test,4,b,7,0,writing_skills,planning_drafting_editing,,"Describe the stages of planning, drafting and editing involved in effective writing."
+BT103_Jun2026,BT-103,2026,H1,test,5,a,7,0,business_correspondence,tender,,What is a tender? Explain its purpose and essential components in business communication.
+BT104_Jun2022,BT-104,2022,H1,train,1,a,7,0,circuit_analysis,kcl_kvl,,State and explain KCL and KVL with suitable example.
+BT104_Jun2022,BT-104,2022,H1,train,1,b,7,0,circuit_analysis,superposition,,Compute the power dissipated in 9 ohm resistor using superposition theorem.
+BT104_Jun2022,BT-104,2022,H1,train,2,a,7,0,ac_circuits,power,,"Discuss the real power, reactive power, apparent power and power factor as regards to AC circuit."
+BT104_Jun2022,BT-104,2022,H1,train,2,b,7,0,three_phase,star_delta_numerical,,3-phase 220V 50Hz load: find power if the same load is connected in star; phase and line quantities of both cases (pf 0.8 lagging).
+BT104_Jun2022,BT-104,2022,H1,train,3,a,7,0,three_phase,star_phasor,,Draw phasor diagram of a 3-phase star connected load and find relation between phase and line voltages and currents.
+BT104_Jun2022,BT-104,2022,H1,train,3,b,7,0,three_phase,delta_numerical,,Delta load with parallel R (2 ohm) and capacitive (-j5 ohm) per phase on balanced 440V supply: find phase and line currents and phasor diagram.
+BT104_Jun2022,BT-104,2022,H1,train,4,a,7,0,magnetic_circuits,energy_density,,Derive an expression for an energy density in magnetic circuits.
+BT104_Jun2022,BT-104,2022,H1,train,4,b,7,0,induction_motor,principle,,Explain the principle of operation of 3-phase induction motor.
+BT104_Jun2022,BT-104,2022,H1,train,5,a,7,0,transformer,tests,,"What are the necessary tests to determine the efficiency, voltage regulation and temperature rise of winding and insulation of transformer?"
+BT104_Jun2022,BT-104,2022,H1,train,5,b,7,0,transformer,turns_ratio_numerical,,A 1100/400V 50Hz single phase transformer has 100 turns on secondary. Calculate number of turns on its primary.
+BT104_Jun2022,BT-104,2022,H1,train,6,a,7,0,ac_circuits,ac_quantities,,"Define with suitable diagram: RMS values, Form factor, Peak factor."
+BT104_Jun2022,BT-104,2022,H1,train,6,b,7,0,transformer,turns_ratio_numerical,,"Transformer with 120 V primary, 12 V secondary and 900 primary turns: how many secondary turns are required?"
+BT104_Jun2022,BT-104,2022,H1,train,7,a,7,0,dc_machine,torque_speed,,Explain the torque-speed characteristic and speed control of separately excited DC motor.
+BT104_Jun2022,BT-104,2022,H1,train,7,b,7,0,bjt,principle_characteristics,,Explain principle of operation and characteristics of BJT.
+BT104_Jun2022,BT-104,2022,H1,train,8,a,7,1,transformer,voltage_regulation,,Voltage Regulation
+BT104_Jun2022,BT-104,2022,H1,train,8,b,7,1,electrical_machines,losses,,Types of losses occurring in electrical machines
+BT104_Jun2022,BT-104,2022,H1,train,8,c,7,1,digital_electronics,logic_gates,,Logic Gates
+BT104_Jun2022,BT-104,2022,H1,train,8,d,7,1,digital_electronics,adder,,Half and full adder circuits
+BT104_Nov2022,BT-104,2022,H2,train,1,a,7,0,circuit_analysis,network_numerical,,"Find the voltage Vab in the network shown (current source, 10 ohm, 4 ohm, 6 ohm, 30 V)."
+BT104_Nov2022,BT-104,2022,H2,train,1,b,7,0,circuit_analysis,thevenin,,Find the current through 6 ohm resistor using Thevenin's theorem (circuit with dependent source 2Vx).
+BT104_Nov2022,BT-104,2022,H2,train,2,a,7,0,ac_circuits,rlc_phasor,,"Draw phasor diagrams of series R-L-C when XL > XC, XL < XC, XL = XC."
+BT104_Nov2022,BT-104,2022,H2,train,2,b,7,0,three_phase,delta_numerical,RG_BEE_DELTA_354,A 3-phase balanced system supplies 110V to a delta connected load of phase impedance (3.54+j3.54) ohm. Determine line currents and draw phasor diagram.
+BT104_Nov2022,BT-104,2022,H2,train,3,a,7,0,three_phase,delta_phasor,,Draw phasor diagram of a 3-phase delta connected load and find relation between phase and line voltages and currents.
+BT104_Nov2022,BT-104,2022,H2,train,3,b,7,0,ac_circuits,resonance,,220 V 100 Hz source supplies series RLC circuit with coil of 50 mH: find capacitor value at resonance frequency 100 Hz.
+BT104_Nov2022,BT-104,2022,H2,train,4,a,7,0,magnetic_circuits,magnetization,,Draw the typical normal magnetization curve of ferromagnetic material.
+BT104_Nov2022,BT-104,2022,H2,train,4,b,7,0,dc_machine,applications,,Explain in detail the Applications of DC Machines.
+BT104_Nov2022,BT-104,2022,H2,train,5,a,7,0,bjt,ce_characteristics,,Draw and explain the output characteristic of a NPN transistor in CE configuration.
+BT104_Nov2022,BT-104,2022,H2,train,5,b,7,0,transformer,emf_turns_numerical,,"Single-phase 50 Hz transformer 6600/600 V, max flux 0.08 Wb: find number of turns in each winding."
+BT104_Nov2022,BT-104,2022,H2,train,6,a,7,0,transformer,losses,,Enumerate the various losses in a transformer. How these losses can be minimized?
+BT104_Nov2022,BT-104,2022,H2,train,6,b,7,0,induction_motor,construction_working,,Explain the construction and working principle of three-phase induction motor with suitable diagram.
+BT104_Nov2022,BT-104,2022,H2,train,7,a,7,0,dc_machine,generator_types,,What is the difference between a separately excited and a self-excited generator?
+BT104_Nov2022,BT-104,2022,H2,train,7,b,7,0,dc_machine,emf_numerical,,"8-pole DC machine, wave winding, 600 conductors, 0.08 Wb, 215 rpm: generated emf; speed needed for 500 V at 0.05 Wb."
+BT104_Nov2022,BT-104,2022,H2,train,8,a,7,1,digital_electronics,flip_flop_rs,,R-S flip-flop
+BT104_Nov2022,BT-104,2022,H2,train,8,b,7,1,digital_electronics,flip_flop_jk,,J-K flip-flop
+BT104_Nov2022,BT-104,2022,H2,train,8,c,7,1,digital_electronics,demorgan,,De-Morgan's theorem
+BT104_Nov2022,BT-104,2022,H2,train,8,d,7,1,circuit_analysis,star_delta,,Star Delta transformation
+BT104_Jun2023,BT-104,2023,H1,train,1,a,,0,circuit_analysis,mesh,,"Using the mesh analysis, find the Io in the circuit (with dependent source 10 io)."
+BT104_Jun2023,BT-104,2023,H1,train,1,b,,0,circuit_analysis,thevenin,,"Find the current flowing through R1 using Thevenin's Theorem (E = 6V, I = 3 A)."
+BT104_Jun2023,BT-104,2023,H1,train,2,a,,0,circuit_analysis,sources,,What do you understand by Source. Discuss different types of Dependent and Independent Voltage and current Sources with suitable sketch.
+BT104_Jun2023,BT-104,2023,H1,train,2,b,,0,ac_circuits,ac_quantities,,"Define: Alternating Quantity, RMS Value, Average value, Form factor, Peak factor."
+BT104_Jun2023,BT-104,2023,H1,train,3,a,,0,ac_circuits,rlc_series_numerical,,"Coil 10 ohm and 0.2 H in series with 100 microfarad across 230V 50Hz: active and reactive current components, voltage across coil, phasor diagram."
+BT104_Jun2023,BT-104,2023,H1,train,3,b,,0,three_phase,star_numerical,,"Balanced star load of 8+6j ohm on 3-phase 50Hz 440V: line current, power absorbed, reactive volt ampere."
+BT104_Jun2023,BT-104,2023,H1,train,4,a,,0,transformer,principle_construction,,State the different types of transformers. Describe the construction and general principle of transformer.
+BT104_Jun2023,BT-104,2023,H1,train,4,b,,0,magnetic_circuits,self_mutual_inductance,,What do you understand by self inductance and mutual inductance. Derive the relation between them.
+BT104_Jun2023,BT-104,2023,H1,train,5,a,,0,transformer,ocsc_numerical,RG_BEE_OCSC_200V,"OC and SC test on single phase transformer (V0=200V, I0=0.7A, W0=20W; Vs=10V, Is=10A, Ws=40W): equivalent circuit parameters referred to primary."
+BT104_Jun2023,BT-104,2023,H1,train,5,b,,0,induction_motor,construction_working,,Explain the construction and working principle of three phase induction motor with suitable diagram.
+BT104_Jun2023,BT-104,2023,H1,train,6,a,,0,induction_motor,slip_numerical,,"3-phase 6 pole 50 Hz induction motor, slip 1% no load and 3% full load: synchronous speed, no load speed, full load speed, rotor current frequency."
+BT104_Jun2023,BT-104,2023,H1,train,6,b,,0,electrical_machines,losses,,Discuss types of losses occurring in electrical machine.
+BT104_Jun2023,BT-104,2023,H1,train,7,a,,0,semiconductor,pn_junction_vi,,Draw and explain the V-I characteristics of a PN junction.
+BT104_Jun2023,BT-104,2023,H1,train,7,b,,0,bjt,cb_characteristics,,Draw the circuit and explain the characteristics of CB configuration.
+BT104_Jun2023,BT-104,2023,H1,train,8,a,,1,digital_electronics,flip_flop_rs,,RS Flip Flop
+BT104_Jun2023,BT-104,2023,H1,train,8,b,,1,circuit_analysis,star_delta,,Star Delta Transformation
+BT104_Jun2023,BT-104,2023,H1,train,8,c,,1,digital_electronics,demorgan,,De Morgan's Theorem
+BT104_Jun2023,BT-104,2023,H1,train,8,d,,1,induction_motor,torque_slip,,Torque-Slip Characteristics
+BT104_Dec2023,BT-104,2023,H2,train,1,a,,0,circuit_analysis,mesh,,Use mesh analysis to determine the three mesh currents in the circuit of the figure.
+BT104_Dec2023,BT-104,2023,H2,train,1,b,,0,circuit_analysis,superposition,,"Using super position, find the V0 in the circuit shown."
+BT104_Dec2023,BT-104,2023,H2,train,2,a,,0,circuit_analysis,star_delta,,Discuss the Star Delta transformation using suitable example.
+BT104_Dec2023,BT-104,2023,H2,train,2,b,,0,ac_circuits,ac_quantities,,"Explain terms pertaining to an A.C. wave: time period, RMS value, average value, form factor."
+BT104_Dec2023,BT-104,2023,H2,train,3,a,,0,ac_circuits,rlc_series_numerical,,"Choke coil 10 ohm and 0.05 H in series with 100 microfarad condenser on 200V 50Hz: impedance, current, power factor, real power."
+BT104_Dec2023,BT-104,2023,H2,train,3,b,,0,ac_circuits,rlc_series_derivation,,"Derive an expression of impedance, current, power factor, power in watts in RLC series circuit."
+BT104_Dec2023,BT-104,2023,H2,train,4,a,,0,ac_circuits,power,,"Discuss active, reactive and apparent power in series RLC circuits."
+BT104_Dec2023,BT-104,2023,H2,train,4,b,,0,magnetic_circuits,magnetization,,Discuss magnetization characteristics of ferromagnetic material.
+BT104_Dec2023,BT-104,2023,H2,train,5,a,,0,magnetic_circuits,em_induction_laws,,Discuss the laws of Electromagnetic induction.
+BT104_Dec2023,BT-104,2023,H2,train,5,b,,0,transformer,ocsc_numerical,RG_BEE_OCSC_200V,"OC and SC test on single phase transformer (V0=200V, I0=0.7A, W0=20W; Vs=10V, Is=10A, Ws=40W): equivalent circuit parameters referred to primary."
+BT104_Dec2023,BT-104,2023,H2,train,6,a,,0,induction_motor,torque_slip,,Draw and explain the complete Torque-slip characteristics of 3 phase induction motor.
+BT104_Dec2023,BT-104,2023,H2,train,6,b,,0,induction_motor,efficiency_numerical,,"3-phase induction motor core loss 100W equals mechanical loss, stator copper loss 150W, shaft power 2000W, slip 4%: find efficiency."
+BT104_Dec2023,BT-104,2023,H2,train,7,a,,0,digital_electronics,adder,,What do you understand by Adder circuit? Draw and explain the working principle of full adder circuit.
+BT104_Dec2023,BT-104,2023,H2,train,7,b,,0,bjt,operating_point,,"Fixed bias circuit using n-p-n transistor: find operating point if VCC=24V, RB=220k, RC=4.7k."
+BT104_Dec2023,BT-104,2023,H2,train,8,a,,1,digital_electronics,flip_flop_jk,,J-K Flip Flop
+BT104_Dec2023,BT-104,2023,H2,train,8,b,,1,circuit_analysis,sources,,Dependent and Independent Sources
+BT104_Dec2023,BT-104,2023,H2,train,8,c,,1,transformer,ocsc_test,,Open circuit and short circuit test
+BT104_Dec2023,BT-104,2023,H2,train,8,d,,1,digital_electronics,demorgan,,De-Morgan's Theorem
+BT104_Jun2024,BT-104,2024,H1,train,1,a,,0,circuit_analysis,sources,,Discuss ideal voltage source and ideal current source with neat diagram. How ideal voltage source can be converted into ideal current source.
+BT104_Jun2024,BT-104,2024,H1,train,1,b,,0,circuit_analysis,superposition,,State and explain the superposition theorem with suitable example.
+BT104_Jun2024,BT-104,2024,H1,train,2,a,,0,circuit_analysis,mesh,,"Using the mesh analysis, find the current through 5 ohm resistor in the network shown."
+BT104_Jun2024,BT-104,2024,H1,train,2,b,,0,ac_circuits,ac_quantities;power;three_phase_supply,,"Define: average and RMS value of AC voltage, power factor, active, reactive and apparent power, three phase balanced supply."
+BT104_Jun2024,BT-104,2024,H1,train,3,a,,0,three_phase,delta_phasor,,Draw phasor diagram of a 3-phase delta connected load and find relation between phase and line voltages and currents.
+BT104_Jun2024,BT-104,2024,H1,train,3,b,,0,ac_circuits,rlc_series_numerical,,"220 V 50 Hz supply to series RLC (50 ohm, 0.2 H, 100 microfarad): impedance, current and voltage across R, L, C."
+BT104_Jun2024,BT-104,2024,H1,train,4,a,,0,magnetic_circuits,magnetization,,Discuss magnetization characteristics of ferromagnetic material.
+BT104_Jun2024,BT-104,2024,H1,train,4,b,,0,transformer,phasor_diagram,,Draw the complete phasor diagram of a single phase transformer for an inductive load and write the notations used.
+BT104_Jun2024,BT-104,2024,H1,train,5,a,,0,magnetic_circuits,self_mutual_inductance,,What do you understand by self inductance and mutual inductance. Derive the relation between them.
+BT104_Jun2024,BT-104,2024,H1,train,5,b,,0,dc_machine,construction_working,,Explain the construction and working principle of a DC machine with neat diagram.
+BT104_Jun2024,BT-104,2024,H1,train,6,a,,0,induction_motor,torque_slip,,Discuss the Torque-slip characteristics of 3-Phase Induction Motor.
+BT104_Jun2024,BT-104,2024,H1,train,6,b,,0,induction_motor,slip_numerical,,6 pole alternator at 1200 rpm supplies 3-phase induction motor wound for 4 poles; rotor emf makes 3 alternations per second: find actual rotor speed.
+BT104_Jun2024,BT-104,2024,H1,train,7,a,,0,semiconductor,types,,What do you understand by semiconductor. Explain the different types of semiconductors in details.
+BT104_Jun2024,BT-104,2024,H1,train,7,b,,0,digital_electronics,adder,,What is the need of full adder circuit? Design a Full adder circuit with truth table and logic diagram.
+BT104_Jun2024,BT-104,2024,H1,train,8,a,,1,circuit_analysis,star_delta,,Star Delta Transformation
+BT104_Jun2024,BT-104,2024,H1,train,8,b,,1,digital_electronics,flip_flop_jk,,J-K Flip-Flop
+BT104_Jun2024,BT-104,2024,H1,train,8,c,,1,magnetic_circuits,em_induction_laws,,Laws of Electromagnetic Induction
+BT104_Jun2024,BT-104,2024,H1,train,8,d,,1,three_phase,power,,Power in balanced and Unbalanced Three Phase System
+BT104_Dec2024,BT-104,2024,H2,train,1,a,,0,circuit_analysis,sources,,What do you understand by dependent and Independent sources? Explain with neat sketches. How can a voltage source be converted into a current source?
+BT104_Dec2024,BT-104,2024,H2,train,1,b,,0,circuit_analysis,nodal,,"Using Nodal Analysis, find the current through the 10 ohm resistor in the figure."
+BT104_Dec2024,BT-104,2024,H2,train,2,a,,0,circuit_analysis,superposition,,Find the value of current in branch AB by using Super position Theorem.
+BT104_Dec2024,BT-104,2024,H2,train,2,b,,0,ac_circuits,ac_quantities,,"Define average value, RMS value, form factor and peak factor of an AC quantity. How are they calculated for a sinusoidal waveform?"
+BT104_Dec2024,BT-104,2024,H2,train,3,a,,0,ac_circuits,rlc_series_numerical,,"Coil of resistance 100 and 0.1 H in series with 150 pF across 200V 50Hz: reactances, impedance, current, power factor, voltage across coil and capacitor."
+BT104_Dec2024,BT-104,2024,H2,train,3,b,,0,three_phase,delta_numerical,RG_BEE_DELTA_354,A 3-phase balanced system supplies 110V to a delta connected load of phase impedance (3.54+j3.54) ohm. Determine line current and draw phasor diagram.
+BT104_Dec2024,BT-104,2024,H2,train,4,a,,0,magnetic_circuits,self_mutual_inductance,,What do you understand by self inductance and mutual inductance. Derive the relation between them.
+BT104_Dec2024,BT-104,2024,H2,train,4,b,,0,magnetic_circuits,em_induction_laws,,Discuss the laws of electromagnetic Induction.
+BT104_Dec2024,BT-104,2024,H2,train,5,a,,0,transformer,ocsc_numerical,RG_BEE_OCSC_200V,"OC and SC test on single phase transformer (V0=200V, I0=0.7A, W0=20W; Vs=10V, Is=10A, Ws=40W): equivalent circuit parameters referred to primary."
+BT104_Dec2024,BT-104,2024,H2,train,5,b,,0,induction_motor,construction_working;torque_slip,,Discuss construction and working principle of three phase induction motor. Draw its torque slip characteristic. Why can it not run at synchronous speed?
+BT104_Dec2024,BT-104,2024,H2,train,6,a,,0,dc_machine,parts_construction,,Describe D.C. machine with suitable sketches showing main parts and construction details.
+BT104_Dec2024,BT-104,2024,H2,train,6,b,,0,induction_motor,slip_numerical,,"3-phase 440 V 50 hp 50 Hz induction motor at 1440 rpm: poles, synchronous speed, slip, slip rpm, rotor speed w.r.t. rotor/stator/stator mmf, rotor emf."
+BT104_Dec2024,BT-104,2024,H2,train,7,a,,0,digital_electronics,number_systems,,"Solve for x: (257)8=(x)2, (21.625)10=(x)2... number system conversions."
+BT104_Dec2024,BT-104,2024,H2,train,7,b,,0,bjt,ce_characteristics,,"With the help of input and output characteristics, explain the operation of BJT in Common emitter configuration."
+BT104_Dec2024,BT-104,2024,H2,train,8,a,,1,circuit_analysis,star_delta,,Star Delta Transformation
+BT104_Dec2024,BT-104,2024,H2,train,8,b,,1,digital_electronics,flip_flop_jk,,J-K Flip-Flop
+BT104_Dec2024,BT-104,2024,H2,train,8,c,,1,magnetic_circuits,magnetization,,Magnetization Characteristics of Ferromagnetic Material
+BT104_Dec2024,BT-104,2024,H2,train,8,d,,1,three_phase,power,,Power in balanced and Unbalanced Three Phase System
+BT104_Jun2025,BT-104,2025,H1,train,1,a,,0,circuit_analysis,kcl_kvl,,State and explain Kirchhoff's current and voltage law.
+BT104_Jun2025,BT-104,2025,H1,train,1,b,,0,circuit_analysis,network_numerical,,For the circuit shown in Fig (i) find the current in 2 ohm resistor.
+BT104_Jun2025,BT-104,2025,H1,train,2,a,,0,circuit_analysis,superposition,,State and explain Superposition theorem.
+BT104_Jun2025,BT-104,2025,H1,train,2,b,,0,circuit_analysis,mesh,,Find the current through 5-ohm resistance in Fig (ii) using mesh current analysis.
+BT104_Jun2025,BT-104,2025,H1,train,3,a,,0,ac_circuits,ac_quantities,,"Define with respect to alternating quantity: RMS value, Peak value, Average value, Instantaneous value."
+BT104_Jun2025,BT-104,2025,H1,train,3,b,,0,ac_circuits,rl_series_numerical,,"4 ohm resistor with 10 mH inductor across 100V 50Hz: input current, voltages, power factor, actual power."
+BT104_Jun2025,BT-104,2025,H1,train,4,a,,0,magnetic_circuits,em_induction_laws,,Explain Faraday's laws of electromagnetic induction.
+BT104_Jun2025,BT-104,2025,H1,train,4,b,,0,basics,rlc_roles,,"Explain the role of resistance, capacitance and inductance in an electric circuit."
+BT104_Jun2025,BT-104,2025,H1,train,5,a,,0,transformer,principle,,Explain the working principle of a single-phase transformer.
+BT104_Jun2025,BT-104,2025,H1,train,5,b,,0,transformer,efficiency_numerical,,"25 kVA 2000/200 transformer, iron loss 350W, copper loss 400W: efficiency at full load."
+BT104_Jun2025,BT-104,2025,H1,train,6,a,,0,dc_machine,parts_construction,,Explain with schematic diagram different parts of D.C. machines.
+BT104_Jun2025,BT-104,2025,H1,train,6,b,,0,induction_motor,principle,,Explain the principle of three phase induction motor.
+BT104_Jun2025,BT-104,2025,H1,train,7,a,,0,semiconductor,diode_vi,,Draw and explain the V-I characteristic of diode.
+BT104_Jun2025,BT-104,2025,H1,train,7,b,,0,bjt,cb_principle,,Explain the working principle of common base transistor.
+BT104_Jun2025,BT-104,2025,H1,train,8,a,,1,digital_electronics,logic_gates,,Logic gates
+BT104_Jun2025,BT-104,2025,H1,train,8,b,,1,digital_electronics,flip_flop_rs,,R-S flip flop
+BT104_Jun2025,BT-104,2025,H1,train,8,c,,1,magnetic_circuits,compare_electric_magnetic,,Compare electric and magnetic circuit
+BT104_Jun2025,BT-104,2025,H1,train,8,d,,1,magnetic_circuits,magnetization,,B-H curve
+BT104_Dec2025,BT-104,2025,H2,train,1,a,,0,circuit_analysis,thevenin,,State the steps to solve Thevenin's Theorem. An electric iron rated 1000W 240V: find current drawn and resistance of heating element.
+BT104_Dec2025,BT-104,2025,H2,train,1,b,,0,circuit_analysis,superposition,,Find the current through 3 ohm resistor using superposition theorem in given figure.
+BT104_Dec2025,BT-104,2025,H2,train,2,a,,0,three_phase,star_delta_connections,,Explain Star and Delta connected three phase balanced circuits.
+BT104_Dec2025,BT-104,2025,H2,train,2,b,,0,ac_circuits,rlc_series_numerical,,"Series RLC (12 ohm, 0.15 H, 100 microfarad) across 100V 50Hz: impedance, current, power factor, voltage phasor diagram."
+BT104_Dec2025,BT-104,2025,H2,train,3,a,,0,magnetic_circuits,self_mutual_inductance,,Derive expression for coefficient of self-inductance for a solenoid and mutual inductance for closely wound solenoids.
+BT104_Dec2025,BT-104,2025,H2,train,3,b,,0,magnetic_circuits,magnetization,,Discuss some of the magnetization characteristics of ferromagnetic materials.
+BT104_Dec2025,BT-104,2025,H2,train,4,a,,0,dc_machine,construction_principle,,With a neat circuit diagram explain the construction and principle of operation of DC Motor.
+BT104_Dec2025,BT-104,2025,H2,train,4,b,,0,induction_motor,slip_numerical,,"3-phase 50 Hz 2-pole induction motor full speed 2860 rpm: synchronous speed, slip, rotor emf frequency."
+BT104_Dec2025,BT-104,2025,H2,train,5,a,,0,bjt,alpha_beta,,"Define alpha and beta for BJT and derive relationship. For alpha=0.98, ICBO=5 microamp, IB=100 microamp find IC and IE."
+BT104_Dec2025,BT-104,2025,H2,train,5,b,,0,digital_electronics,flip_flop_rs,,Draw the circuit of an S-R flip flop using NAND gates. Explain it.
+BT104_Dec2025,BT-104,2025,H2,train,6,a,,0,circuit_analysis,equivalent_resistance,,Determine the equivalent resistance between terminals A and B in the given figure.
+BT104_Dec2025,BT-104,2025,H2,train,6,b,,0,three_phase,delta_numerical,,"Three balanced impedances in delta across 3-phase 400V 50Hz, line current 20A at lagging pf 0.3: find impedance in each phase."
+BT104_Dec2025,BT-104,2025,H2,train,7,a,,0,digital_electronics,demorgan,,State and Prove Demorgan's theorem.
+BT104_Dec2025,BT-104,2025,H2,train,7,b,,0,transformer,ocsc_test,,Explain open circuit and short circuit test.
+BT104_Dec2025,BT-104,2025,H2,train,8,a,,1,circuit_analysis,sources,,Voltage and current sources
+BT104_Dec2025,BT-104,2025,H2,train,8,b,,1,dc_machine,applications,,Applications of DC machine
+BT104_Dec2025,BT-104,2025,H2,train,8,c,,1,digital_electronics,adder,,Half and Full adder circuits
+BT104_Jun2026,BT-104,2026,H1,test,1,a,,0,circuit_analysis,sources,,Explain independent and dependent voltage and current sources with neat circuit symbols. Discuss types of dependent sources and their applications.
+BT104_Jun2026,BT-104,2026,H1,test,1,b,,0,circuit_analysis,superposition,,Use superposition theorem to find Io in the circuit shown in Figure.
+BT104_Jun2026,BT-104,2026,H1,test,2,a,,0,circuit_analysis,equivalent_resistance,,"For the circuit shown in Figure, determine the equivalent resistance between A and B."
+BT104_Jun2026,BT-104,2026,H1,test,2,b,,0,ac_circuits,power,,"Explain active, reactive and apparent power. Draw the power triangle and derive the expression for power factor."
+BT104_Jun2026,BT-104,2026,H1,test,3,a,,0,ac_circuits,rl_series,,"Analyze a series R-L circuit. Draw the phasor diagram and derive expressions for impedance, current, power factor and power."
+BT104_Jun2026,BT-104,2026,H1,test,3,b,,0,three_phase,power_measurement,,Discuss the measurement of power in balanced and unbalanced three-phase circuits.
+BT104_Jun2026,BT-104,2026,H1,test,4,a,,0,transformer,principle_emf,,Explain construction and working principle of a single-phase transformer with neat diagram. Derive the EMF equation.
+BT104_Jun2026,BT-104,2026,H1,test,4,b,,0,magnetic_circuits,ac_excitation,,Explain the behaviour of a magnetic circuit under AC excitation. Discuss magnetizing current and core losses.
+BT104_Jun2026,BT-104,2026,H1,test,5,a,,0,magnetic_circuits,em_induction_laws,,State and explain Faraday's Laws of Electromagnetic Induction. Discuss the factors affecting the induced EMF.
+BT104_Jun2026,BT-104,2026,H1,test,5,b,,0,induction_motor,construction_working;slip,,Explain the construction and working principle of a three-phase induction motor. Discuss the concept of slip.
+BT104_Jun2026,BT-104,2026,H1,test,6,a,,0,electrical_machines,losses,,Explain the different types of losses occurring in electrical machines. Discuss methods to reduce these losses.
+BT104_Jun2026,BT-104,2026,H1,test,6,b,,0,digital_electronics,adder,,"Explain the working principle of a Full Adder with logic circuit, truth table and Boolean expressions."
+BT104_Jun2026,BT-104,2026,H1,test,7,a,,0,digital_electronics,flip_flop_jk,,"Explain working principle of a J-K Flip-Flop with logic diagram, truth table, characteristic equation; how it eliminates the invalid state of the R-S flip-flop."
+BT104_Jun2026,BT-104,2026,H1,test,7,b,,0,bjt,principle_construction,,"Explain the construction, working principle and operation of a Bipolar Junction Transistor (BJT) with neat diagrams."
+BT104_Jun2026,BT-104,2026,H1,test,8,a,,1,circuit_analysis,thevenin,,Thevenin's theorem
+BT104_Jun2026,BT-104,2026,H1,test,8,b,,1,transformer,ocsc_test,,Open circuit and short circuit test
+BT104_Jun2026,BT-104,2026,H1,test,8,c,,1,digital_electronics,demorgan,,De-morgan's theorem
+BT104_Jun2026,BT-104,2026,H1,test,8,d,,1,semiconductor,diode_vi,,PN Diode and its V-I characteristics
+BT201_Jun2022,BT-201,2022,H1,train,1,a,,0,quantum_mechanics,wave_function,,Discuss the physical significance of wave function.
+BT201_Jun2022,BT-201,2022,H1,train,1,b,,0,quantum_mechanics,particle_in_box,,Deduce the energy eigen values and wave function of a particle moving in one dimensional box.
+BT201_Jun2022,BT-201,2022,H1,train,2,a,,0,quantum_mechanics,schrodinger_time_dependent,,Obtain the time dependent Schrodinger wave equation.
+BT201_Jun2022,BT-201,2022,H1,train,2,b,,0,interference,michelson,,Discuss the construction and working of Michelson interferometer.
+BT201_Jun2022,BT-201,2022,H1,train,3,a,,0,interference,superposition,,What is superposition of waves? Explain constructive and destructive interference.
+BT201_Jun2022,BT-201,2022,H1,train,3,b,,0,interference,newton_rings,,Explain the formation of Newton's rings. Obtain the expression to find the wavelength of light.
+BT201_Jun2022,BT-201,2022,H1,train,4,a,,0,semiconductors,zener_diode,,What is Zener diode? Discuss its I-V characteristics.
+BT201_Jun2022,BT-201,2022,H1,train,4,b,,0,semiconductors,hall_effect,,Deduce an expression for Hall coefficient and Hall voltage.
+BT201_Jun2022,BT-201,2022,H1,train,5,a,,0,semiconductors,fermi_level,,Explain the variation of Fermi level in N-type semiconductor with concentration and temperature.
+BT201_Jun2022,BT-201,2022,H1,train,5,b,,0,laser,ruby_laser,,Explain the construction and working of Ruby laser with neat diagram.
+BT201_Jun2022,BT-201,2022,H1,train,6,a,,0,laser,properties,,Discuss the properties of Laser light.
+BT201_Jun2022,BT-201,2022,H1,train,6,b,,0,optical_fibre,acceptance_angle_na,RG_PHY_FIBRE_155_150,Deduce the expression for acceptance angle of an optical fiber. Find acceptance angle for core 1.55 and cladding 1.50.
+BT201_Jun2022,BT-201,2022,H1,train,7,a,,0,dielectrics,polarization,,Write a note on different types of polarizations in dielectric materials.
+BT201_Jun2022,BT-201,2022,H1,train,7,b,,0,electromagnetism,continuity_equation,,Discuss about the continuity equation.
+BT201_Jun2022,BT-201,2022,H1,train,8,a,,1,quantum_mechanics,uncertainty_principle,,Heisenberg's uncertainty principle
+BT201_Jun2022,BT-201,2022,H1,train,8,b,,1,interference,mach_zehnder,,Mach-Zehnder interferometer
+BT201_Jun2022,BT-201,2022,H1,train,8,c,,1,semiconductors,solar_cell,,Solar cell
+BT201_Jun2022,BT-201,2022,H1,train,8,d,,1,optical_fibre,v_number,,V number
+BT201_Nov2022,BT-201,2022,H2,train,1,a,,0,quantum_mechanics,uncertainty_principle,,Explain the Heisenberg's uncertainty principle in detail.
+BT201_Nov2022,BT-201,2022,H2,train,1,b,,0,quantum_mechanics,group_phase_velocity,,Deduce the relation between phase and group velocities.
+BT201_Nov2022,BT-201,2022,H2,train,2,a,,0,quantum_mechanics,schrodinger_time_independent,,Obtain the time independent Schrodinger wave equation.
+BT201_Nov2022,BT-201,2022,H2,train,2,b,,0,interference,newton_rings,,How the Newton's rings are formed? Deduce the expression for diameter of dark and bright fringes.
+BT201_Nov2022,BT-201,2022,H2,train,3,a,,0,interference,mach_zehnder,,Describe the construction and working of Mach-Zehnder interferometer.
+BT201_Nov2022,BT-201,2022,H2,train,3,b,,0,diffraction,grating,,"Explain the diffraction grating. Sodium light on grating with 4250 lines per cm, second order at 30 degrees: find wavelength."
+BT201_Nov2022,BT-201,2022,H2,train,4,a,,0,semiconductors,pn_diode,,What is P-N junction diode? Discuss its I-V characteristics.
+BT201_Nov2022,BT-201,2022,H2,train,4,b,,0,semiconductors,solar_cell,,Explain the construction and working of solar cell with neat diagrams.
+BT201_Nov2022,BT-201,2022,H2,train,5,a,,0,semiconductors,hall_effect,,Derive an expression for Hall coefficient and Hall voltage.
+BT201_Nov2022,BT-201,2022,H2,train,5,b,,0,laser,einstein_coefficients,,Derive the relationship between Einstein A and B coefficients.
+BT201_Nov2022,BT-201,2022,H2,train,6,a,,0,laser,he_ne_laser,,Explain the construction and working of He-Ne laser.
+BT201_Nov2022,BT-201,2022,H2,train,6,b,,0,optical_fibre,acceptance_angle_na,RG_PHY_FIBRE_155_150,Explain numerical aperture of an optical fiber. Calculate NA for core 1.55 and cladding 1.50.
+BT201_Nov2022,BT-201,2022,H2,train,7,a,,0,electromagnetism,gauss_stokes,,State and explain Stoke's and Gauss theorem.
+BT201_Nov2022,BT-201,2022,H2,train,7,b,,0,electromagnetism,maxwell_equations,,Derive Maxwell equations in vacuum.
+BT201_Nov2022,BT-201,2022,H2,train,8,a,,1,quantum_mechanics,wave_function,,Physical significance of wave function
+BT201_Nov2022,BT-201,2022,H2,train,8,b,,1,interference,young_double_slit,,Young's double slit experiment
+BT201_Nov2022,BT-201,2022,H2,train,8,c,,1,solid_state,bloch_theorem,,Bloch's theorem
+BT201_Nov2022,BT-201,2022,H2,train,8,d,,1,laser,properties,,Properties of Laser Light
+BT201_Jun2023,BT-201,2023,H1,train,1,a,7,0,quantum_mechanics,uncertainty_principle,,State and prove (elementary proof) Heisenberg's uncertainty principle.
+BT201_Jun2023,BT-201,2023,H1,train,1,b,7,0,quantum_mechanics,schrodinger_both,,Derive time dependent and time independent Schrodinger wave equation.
+BT201_Jun2023,BT-201,2023,H1,train,2,a,7,0,interference,mach_zehnder,,Explain the working principle of Mach-Zehnder interferometer with suitable ray diagram.
+BT201_Jun2023,BT-201,2023,H1,train,2,b,7,0,diffraction,rayleigh_resolution;grating,,Explain Rayleigh's criterion of resolution. Derive an expression for resolving power of a grating.
+BT201_Jun2023,BT-201,2023,H1,train,3,a,7,0,semiconductors,pn_diode;zener_diode,,Draw and explain V-I characteristic of P-N junction diode. Differentiate between Avalanche and Zener breakdown.
+BT201_Jun2023,BT-201,2023,H1,train,3,b,7,0,solid_state,kronig_penney,,Explain Kronig Penney model for periodic potential. Write the Schrodinger equation and discuss conclusion.
+BT201_Jun2023,BT-201,2023,H1,train,4,a,7,0,optical_fibre,working_principle;v_number,,"Working principle of an optical fibre, how light propagates; define numerical aperture, population inversion, V-number."
+BT201_Jun2023,BT-201,2023,H1,train,4,b,7,0,laser,co2_laser,,Explain construction and working of CO2 laser with suitable energy level diagram.
+BT201_Jun2023,BT-201,2023,H1,train,5,a,7,1,semiconductors,zener_diode,,Zener diode
+BT201_Jun2023,BT-201,2023,H1,train,5,b,7,1,interference,newton_rings,,Newton's ring
+BT201_Jun2023,BT-201,2023,H1,train,5,c,7,1,semiconductors,fermi_level,,Intrinsic and Extrinsic semiconductor through Fermi level
+BT201_Jun2023,BT-201,2023,H1,train,5,d,7,1,semiconductors,solar_cell,,Solar cell
+BT201_Jun2023,BT-201,2023,H1,train,6,a,7,0,electromagnetism,continuity_equation,,State and prove equation of continuity. Explain its significance.
+BT201_Jun2023,BT-201,2023,H1,train,6,b,7,0,electromagnetism,electric_field_line_charge,,Define electric field intensity. Find the expression for electric intensity due to infinite line charge.
+BT201_Jun2023,BT-201,2023,H1,train,7,a,7,0,semiconductors,hall_effect,,Explain Hall effect. Derive expression for Hall coefficient and Hall angle.
+BT201_Jun2023,BT-201,2023,H1,train,7,b,7,0,quantum_mechanics,wave_function;operators,,Define wave function and state its properties. Derive energy and momentum operator.
+BT201_Jun2023,BT-201,2023,H1,train,8,a,7,0,interference,young_double_slit,,What is interference of light? Describe Young's experiment and derive expression of fringe width.
+BT201_Jun2023,BT-201,2023,H1,train,8,b,7,0,laser,spontaneous_vs_stimulated;applications,,Difference between spontaneous and stimulated emission. Applications of laser.
+BT201_Dec2023,BT-201,2023,H2,train,1,a,,0,quantum_mechanics,uncertainty_principle,,State and prove uncertainty principle.
+BT201_Dec2023,BT-201,2023,H2,train,1,b,,0,quantum_mechanics,operators,,Discuss the energy and momentum operator.
+BT201_Dec2023,BT-201,2023,H2,train,1,c,,0,quantum_mechanics,schrodinger_time_dependent,,Derive the time dependent Schrodinger wave equation.
+BT201_Dec2023,BT-201,2023,H2,train,2,a,,0,interference,division_amplitude_wavefront,,Differentiate between division of amplitude and division of wavefront.
+BT201_Dec2023,BT-201,2023,H2,train,2,b,,0,interference,newton_rings,RG_PHY_NEWTON_042,"Newton's Ring: nth and (n+14)th ring diameters 0.42 cm and 0.70 cm, radius of curvature 100 cm: calculate wavelength of light."
+BT201_Dec2023,BT-201,2023,H2,train,2,c,,0,interference,michelson,,Explain Michelson's Interferometer experiment with labelled diagram and types of fringes.
+BT201_Dec2023,BT-201,2023,H2,train,3,a,,0,solid_state,density_of_states,,Write short notes on Density of State.
+BT201_Dec2023,BT-201,2023,H2,train,3,b,,0,semiconductors,fermi_level,,Explain the Fermi level shifting in semiconductors.
+BT201_Dec2023,BT-201,2023,H2,train,3,c,,0,solid_state,bloch_theorem,,State and prove Bloch Theorem.
+BT201_Dec2023,BT-201,2023,H2,train,4,a,,0,laser,population_inversion,,Explain population inversion.
+BT201_Dec2023,BT-201,2023,H2,train,4,b,,0,laser,properties,,Write the properties of LASER.
+BT201_Dec2023,BT-201,2023,H2,train,4,c,,0,laser,he_ne_laser,,Discuss the working of He-Ne Laser with labelled diagram.
+BT201_Dec2023,BT-201,2023,H2,train,5,a,,0,electromagnetism,electrostatic_potential,,Explain the electrostatic potential for a charge distribution.
+BT201_Dec2023,BT-201,2023,H2,train,5,b,,0,electromagnetism,gradient_divergence,,"Define gradient of a scalar field, divergence of a vector field."
+BT201_Dec2023,BT-201,2023,H2,train,5,c,,0,electromagnetism,gauss_stokes,,State and prove Stoke's Theorem.
+BT201_Dec2023,BT-201,2023,H2,train,6,a,,0,quantum_mechanics,dual_nature,,Explain Dual nature of light.
+BT201_Dec2023,BT-201,2023,H2,train,6,b,,0,quantum_mechanics,group_phase_velocity,,Establish the relation between Vp and Vg.
+BT201_Dec2023,BT-201,2023,H2,train,6,c,,0,quantum_mechanics,particle_in_box,,Prove that for one dimensional motion of a particle in a box psi_n = A sin(n pi x / L).
+BT201_Dec2023,BT-201,2023,H2,train,7,a,,0,interference,superposition,,Define superposition of waves.
+BT201_Dec2023,BT-201,2023,H2,train,7,b,,0,diffraction,rayleigh_resolution,,Explain the Rayleigh's criteria for resolving power.
+BT201_Dec2023,BT-201,2023,H2,train,7,c,,0,interference,young_double_slit,,"Discuss Young's double slit experiment with labelled diagram, formula used and significance."
+BT201_Dec2023,BT-201,2023,H2,train,8,a,,0,laser,applications,,Write down the applications of LASER in engineering and medicine.
+BT201_Dec2023,BT-201,2023,H2,train,8,b,,0,optical_fibre,total_internal_reflection,,Write down the importance of total internal reflection in optical fiber.
+BT201_Dec2023,BT-201,2023,H2,train,8,c,,0,optical_fibre,acceptance_angle_na,RG_PHY_FIBRE_145_141,Calculate numerical aperture and acceptance angle for optical fiber with core 1.45 and cladding 1.41.
+BT201_Jun2024,BT-201,2024,H1,train,1,a,4,0,quantum_mechanics,group_phase_velocity,,Define phase velocity and group velocity.
+BT201_Jun2024,BT-201,2024,H1,train,1,b,4,0,quantum_mechanics,uncertainty_principle,,Explain uncertainty principle.
+BT201_Jun2024,BT-201,2024,H1,train,1,c,6,0,quantum_mechanics,schrodinger_time_independent,,Derive the time independent Schrodinger wave equation.
+BT201_Jun2024,BT-201,2024,H1,train,2,a,4,0,interference,path_phase_difference,,Define path difference and phase difference.
+BT201_Jun2024,BT-201,2024,H1,train,2,b,4,0,diffraction,grating,,Minimum number of lines in a grating to just resolve in second order lines of 5890 and 5896 angstrom.
+BT201_Jun2024,BT-201,2024,H1,train,2,c,6,0,diffraction,fraunhofer_single_slit,,Derive the expression for intensity due to diffraction at a single slit.
+BT201_Jun2024,BT-201,2024,H1,train,3,a,4,0,semiconductors,fermi_level,,Explain the Fermi level shifting in semiconductors.
+BT201_Jun2024,BT-201,2024,H1,train,3,b,4,0,solid_state,free_electron_theory,,Discuss the free electron theory of motors (as printed).
+BT201_Jun2024,BT-201,2024,H1,train,3,c,6,0,semiconductors,zener_diode,,Draw the V-I characteristics of Zener diode.
+BT201_Jun2024,BT-201,2024,H1,train,4,a,4,0,laser,properties,,Explain the properties of LASER.
+BT201_Jun2024,BT-201,2024,H1,train,4,b,4,0,laser,intensity_numerical,,Find intensity of laser beam of 10 mW power and diameter 1.3 (as printed) assuming uniform intensity.
+BT201_Jun2024,BT-201,2024,H1,train,4,c,6,0,laser,ruby_laser,,Explain the working of Ruby laser with labelled diagram.
+BT201_Jun2024,BT-201,2024,H1,train,5,a,4,0,electromagnetism,gradient_divergence,,Define gradient of a scalar field and divergence of a vector field.
+BT201_Jun2024,BT-201,2024,H1,train,5,b,4,0,electromagnetism,continuity_equation,,State and prove continuity equation.
+BT201_Jun2024,BT-201,2024,H1,train,5,c,6,0,electromagnetism,maxwell_equations,,State and explain Maxwell's equation in vacuum and non conducting medium.
+BT201_Jun2024,BT-201,2024,H1,train,6,a,4,0,quantum_mechanics,operators,,Discuss the energy and momentum operator.
+BT201_Jun2024,BT-201,2024,H1,train,6,b,4,0,quantum_mechanics,dual_nature,,Explain the Dual nature of matter.
+BT201_Jun2024,BT-201,2024,H1,train,6,c,6,0,quantum_mechanics,particle_in_box,,Prove that for one dimensional motion of a particle in a box psi_n = A sin(n pi x / L).
+BT201_Jun2024,BT-201,2024,H1,train,7,a,4,0,interference,division_amplitude_wavefront,,Differentiate between division of amplitude and division of wavefront.
+BT201_Jun2024,BT-201,2024,H1,train,7,b,4,0,interference,newton_rings,RG_PHY_NEWTON_042,"Newton's ring: nth and (n+14)th ring diameters 0.42 cm and 0.70 cm, radius 100 cm: calculate wavelength."
+BT201_Jun2024,BT-201,2024,H1,train,7,c,6,0,interference,michelson,,Explain Michelson's interferometer experiment with labelled diagram and types of fringes.
+BT201_Jun2024,BT-201,2024,H1,train,8,a,4,0,laser,applications,,Write down the applications of LASER in Engineering and Medicine.
+BT201_Jun2024,BT-201,2024,H1,train,8,b,4,0,optical_fibre,total_internal_reflection,,Write down the importance of total internal reflection in optical fiber.
+BT201_Jun2024,BT-201,2024,H1,train,8,c,6,0,optical_fibre,acceptance_angle_na,RG_PHY_FIBRE_145_141,Calculate numerical aperture and acceptance angle for optical fiber with core 1.45 and cladding 1.41.
+BT201_Dec2024,BT-201,2024,H2,train,1,a,7,0,quantum_mechanics,particle_in_box,,Deduce the energy eigenvalues and wave function of a particle moving in one dimensional box.
+BT201_Dec2024,BT-201,2024,H2,train,1,b,7,0,quantum_mechanics,uncertainty_principle,,Explain the Heisenberg's uncertainty principle in detail.
+BT201_Dec2024,BT-201,2024,H2,train,2,a,7,0,diffraction,fraunhofer_single_slit,,Explain the Fraunhofer diffraction due to single slit with necessary analysis.
+BT201_Dec2024,BT-201,2024,H2,train,2,b,7,0,interference,newton_rings,,How the Newton's rings are formed? Deduce the expression for diameter of dark and bright fringes.
+BT201_Dec2024,BT-201,2024,H2,train,3,a,7,0,semiconductors,pn_diode,,"What is P-N junction diode, explain its working and discuss its V-I characteristics."
+BT201_Dec2024,BT-201,2024,H2,train,3,b,7,0,semiconductors,fermi_level,,Explain the variation of Fermi level in N-type semiconductor with concentration and temperature.
+BT201_Dec2024,BT-201,2024,H2,train,4,a,7,0,laser,he_ne_laser,,Explain the construction and working of He-Ne Laser.
+BT201_Dec2024,BT-201,2024,H2,train,4,b,7,0,optical_fibre,acceptance_angle_na,,Deduce expression for acceptance angle of optical fiber. Find acceptance angle for core 1.75 and cladding 1.70.
+BT201_Dec2024,BT-201,2024,H2,train,5,a,7,0,electromagnetism,continuity_equation,,"Starting from charge conservation, derive the continuity equation for current densities in a conducting medium with all assumptions."
+BT201_Dec2024,BT-201,2024,H2,train,5,b,7,0,electromagnetism,electric_field_potential,,Derive the electric field and electrostatic potential for a charge distribution.
+BT201_Dec2024,BT-201,2024,H2,train,6,a,7,0,quantum_mechanics,free_particle_wave_packet,,Discuss the Free Particle Wave Function and Wave Packets.
+BT201_Dec2024,BT-201,2024,H2,train,6,b,7,0,laser,properties,,What is LASER? Discuss the properties of LASER light.
+BT201_Dec2024,BT-201,2024,H2,train,7,a,7,0,semiconductors,hall_effect,,Deduce an expression for Hall coefficient and Hall voltage.
+BT201_Dec2024,BT-201,2024,H2,train,7,b,7,0,electromagnetism,gauss_stokes,,State and derive the divergence (Gauss) theorem and Stoke's theorem.
+BT201_Dec2024,BT-201,2024,H2,train,8,a,7,1,electromagnetism,poynting_vector,,Poynting vector
+BT201_Dec2024,BT-201,2024,H2,train,8,b,7,1,interference,young_double_slit,,Interference and Young's double slit experiment
+BT201_Dec2024,BT-201,2024,H2,train,8,c,7,1,solid_state,kronig_penney,,Kronig Penney Model
+BT201_Dec2024,BT-201,2024,H2,train,8,d,7,1,optical_fibre,v_number,,V-number
+BT201_Jun2025,BT-201,2025,H1,train,1,a,7,0,quantum_mechanics,schrodinger_both,,Derive time dependent and time independent Schrodinger wave equation.
+BT201_Jun2025,BT-201,2025,H1,train,1,b,7,0,quantum_mechanics,wave_function,,Discuss the physical significance of wave function.
+BT201_Jun2025,BT-201,2025,H1,train,2,a,7,0,interference,mach_zehnder,,Describe the construction and working of Mach-Zehnder interferometer.
+BT201_Jun2025,BT-201,2025,H1,train,2,b,7,0,interference,superposition,,What is superposition of wave and interference of light by amplitude splitting?
+BT201_Jun2025,BT-201,2025,H1,train,3,a,7,0,optical_fibre,acceptance_angle_na,,Explain the numerical aperture and acceptance angle of optical fiber.
+BT201_Jun2025,BT-201,2025,H1,train,3,b,7,0,laser,ruby_laser,,Explain the construction and working of Ruby laser with neat diagram.
+BT201_Jun2025,BT-201,2025,H1,train,4,a,7,0,electromagnetism,maxwell_equations,,Explain Maxwell's equations in vacuum.
+BT201_Jun2025,BT-201,2025,H1,train,4,b,7,0,dielectrics,polarization,,Write a note on different types of polarization in dielectric materials.
+BT201_Jun2025,BT-201,2025,H1,train,5,a,7,0,electromagnetism,continuity_equation,,"Starting from charge conservation, derive the continuity equation for current densities in a conducting medium."
+BT201_Jun2025,BT-201,2025,H1,train,5,b,7,0,laser,einstein_coefficients,,What are the Einstein coefficients? Derive the relationship between A and B.
+BT201_Jun2025,BT-201,2025,H1,train,6,a,7,0,diffraction,rayleigh_resolution,,What is the importance of Rayleigh criteria. Explain Rayleigh criterion for limit of resolution.
+BT201_Jun2025,BT-201,2025,H1,train,6,b,7,0,laser,co2_laser,,Explain construction and working of CO2 laser with suitable energy level diagram.
+BT201_Jun2025,BT-201,2025,H1,train,7,a,7,0,semiconductors,zener_diode,,What is Zener diode? Discuss its V-I characteristics.
+BT201_Jun2025,BT-201,2025,H1,train,7,b,7,0,interference,michelson,,Explain in detail the working of Michelson's interferometer.
+BT201_Jun2025,BT-201,2025,H1,train,8,a,5,0,semiconductors,solar_cell,,Solar cell (all three notes compulsory)
+BT201_Jun2025,BT-201,2025,H1,train,8,b,4,0,semiconductors,hall_effect,,Hall effect
+BT201_Jun2025,BT-201,2025,H1,train,8,c,5,0,solid_state,bloch_theorem,,Bloch's theorem
+BT201_Dec2025,BT-201,2025,H2,train,1,a,,0,quantum_mechanics,wave_nature;particle_in_box;schrodinger_time_independent,,Explain wave nature of particles. Derive time-independent Schrodinger equation for particle in 1-D potential box and write wavefunction.
+BT201_Dec2025,BT-201,2025,H2,train,1,b,,0,quantum_mechanics,particle_in_box_numerical,,Particle of mass 9.11e-31 kg in 1-D box of width 10 nm: energy in the first three excited states.
+BT201_Dec2025,BT-201,2025,H2,train,2,a,,0,interference,newton_rings,,Describe how Newton's ring experiment can be used to determine the refractive index of a liquid.
+BT201_Dec2025,BT-201,2025,H2,train,2,b,,0,diffraction,rayleigh_resolution;grating,,Explain Rayleigh criterion; resolving power of plane transmission grating; relation between resolving and dispersive power.
+BT201_Dec2025,BT-201,2025,H2,train,3,a,,0,semiconductors,hall_effect,,Explain Hall effect and derive expression for Hall voltage. Discuss its application.
+BT201_Dec2025,BT-201,2025,H2,train,3,b,,0,semiconductors,fermi_level;density_of_states;bloch_theorem,,Explain Fermi level for intrinsic and extrinsic semiconductors. Discuss density of states and Bloch's theorem.
+BT201_Dec2025,BT-201,2025,H2,train,4,a,,0,laser,einstein_coefficients;population_inversion,,Derive relation between Einstein's coefficients A and B and explain population inversion.
+BT201_Dec2025,BT-201,2025,H2,train,4,b,,0,laser,he_ne_laser,,Explain the construction and working of He-Ne laser with suitable diagram.
+BT201_Dec2025,BT-201,2025,H2,train,5,a,,0,electromagnetism,poynting_vector,,Prove the Poynting theorem and explain physical significance of each term.
+BT201_Dec2025,BT-201,2025,H2,train,5,b,,0,electromagnetism,maxwell_equations,,Derive Maxwell's equations in vacuum.
+BT201_Dec2025,BT-201,2025,H2,train,6,a,,0,quantum_mechanics,uncertainty_principle;group_phase_velocity,,Discuss uncertainty principle. Derive relation between group velocity and phase velocity for a free particle.
+BT201_Dec2025,BT-201,2025,H2,train,6,b,,0,optical_fibre,acceptance_angle_na,RG_PHY_FIBRE_155_150,"Calculate NA, acceptance angle, critical angle and acceptance cone for fibre with RI 1.55 (core) and 1.50 (cladding)."
+BT201_Dec2025,BT-201,2025,H2,train,7,a,,0,optical_fibre,acceptance_angle_na,,Explain acceptance angle and acceptance cone of optical fiber. Derive expression for them.
+BT201_Dec2025,BT-201,2025,H2,train,7,b,,0,diffraction,fraunhofer_single_slit,,Discuss Fraunhofer diffraction at a single slit. Show first subsidiary maximum is about 4.5% of principal maximum.
+BT201_Dec2025,BT-201,2025,H2,train,8,a,,0,interference,newton_rings,,"Newton's rings in reflected light 6000 A, 10th dark ring diameter 0.50 cm: find radius of curvature of lens and thickness of the film."
+BT201_Dec2025,BT-201,2025,H2,train,8,b,,0,interference,michelson,,Explain Michelson interferometer and derive expression for fringe shift due to displacement of mirror.
+BT201_Jun2026,BT-201,2026,H1,test,1,a,,0,quantum_mechanics,particle_in_box,,Explain the Particle in a One-Dimensional Box and derive expressions for energy eigen values and eigen functions.
+BT201_Jun2026,BT-201,2026,H1,test,1,b,,0,quantum_mechanics,schrodinger_time_independent,,Derive the Time-Independent Schrodinger Equation.
+BT201_Jun2026,BT-201,2026,H1,test,2,a,,0,quantum_mechanics,group_phase_velocity,,Derive the relationship between Group Velocity and Phase Velocity for matter waves.
+BT201_Jun2026,BT-201,2026,H1,test,2,b,,0,interference,superposition,,Explain principle of superposition of waves and derive conditions for constructive and destructive interference.
+BT201_Jun2026,BT-201,2026,H1,test,3,a,,0,interference,michelson,,Describe the construction and working of a Michelson Interferometer and mention its applications.
+BT201_Jun2026,BT-201,2026,H1,test,3,b,,0,interference,young_double_slit,,Describe Young's Double Slit Experiment (YDSE) and derive the expression for fringe width.
+BT201_Jun2026,BT-201,2026,H1,test,4,a,,0,solid_state,bloch_theorem,,State and explain Bloch's Theorem.
+BT201_Jun2026,BT-201,2026,H1,test,4,b,,0,semiconductors,solar_cell,,"Describe the construction, working principle and applications of a Solar Cell."
+BT201_Jun2026,BT-201,2026,H1,test,5,a,,0,semiconductors,fermi_level,,Define Fermi Energy and Fermi Level. Explain the Fermi level in intrinsic and extrinsic semiconductors.
+BT201_Jun2026,BT-201,2026,H1,test,5,b,,0,laser,co2_laser,,"Explain the construction, working and applications of the CO2 laser."
+BT201_Jun2026,BT-201,2026,H1,test,6,a,,0,laser,properties,,"Discuss the properties of laser beams: monochromaticity, coherence, directionality and brightness."
+BT201_Jun2026,BT-201,2026,H1,test,6,b,,0,optical_fibre,acceptance_angle_na,,Derive the expression for the Acceptance Angle and Numerical Aperture (NA) of an optical fiber.
+BT201_Jun2026,BT-201,2026,H1,test,7,a,,0,electromagnetism,gauss_stokes,,State and explain Gauss's Divergence Theorem with its applications.
+BT201_Jun2026,BT-201,2026,H1,test,7,b,,0,electromagnetism,electric_field_potential,,Calculate the electric field and electrostatic potential due to a continuous charge distribution.
+BT201_Jun2026,BT-201,2026,H1,test,8,a,,1,electromagnetism,continuity_equation,,Derive the Continuity Equation.
+BT201_Jun2026,BT-201,2026,H1,test,8,b,,1,optical_fibre,v_number,,V-number
+BT201_Jun2026,BT-201,2026,H1,test,8,c,,1,solid_state,kronig_penney,,Kronig-Penney Model
+BT201_Jun2026,BT-201,2026,H1,test,8,d,,1,diffraction,grating,,Grating equation

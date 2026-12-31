@@ -1,0 +1,412 @@
+﻿Subject,Year,Topic,Subtopic,Question_Count,Marks,Appeared_Last_Year,Appeared_Last_2_Years,Frequency,Recency_Weight,question
+Physics,2022-Nov,Quantum Mechanics,Heisenberg Uncertainty Principle,1,7,0,0,1,1.0,Q1(a): Explain the Heisenberg's uncertainty principle in detail.
+Physics,2022-Nov,Quantum Mechanics,Group and Phase Velocity,1,7,0,0,1,1.0,Q1(b): Deduce the relation between phase and group velocities.
+Physics,2022-Nov,Quantum Mechanics,Schrodinger Wave Equation,1,7,0,0,1,1.0,Q2(a): Obtain the time independent Schrodinger wave equation.
+Physics,2022-Nov,Quantum Mechanics,Physical Significance of Wave Function,1,7,0,0,1,1.0,Q8(a): Physical significance of wave function
+Physics,2022-Nov,Wave Optics,Newtons Rings,1,7,0,0,1,1.0,Q2(b): How the Newton's rings are formed? Deduce the expression for diameter of dark and bright fringes.
+Physics,2022-Nov,Wave Optics,Mach-Zehnder Interferometer,1,7,0,0,1,1.0,Q3(a): Describe the construction and working of Mach-Zehnder interferometer.
+Physics,2022-Nov,Wave Optics,Diffraction Grating,1,7,0,0,1,1.0,"Q3(b): Explain the diffraction grating. Sodium light on grating with 4250 lines per cm, second order at 30 degrees: find wavelength."
+Physics,2022-Nov,Wave Optics,Youngs Double Slit Experiment,1,7,0,0,1,1.0,Q8(b): Young's double slit experiment
+Physics,2022-Nov,Solid State Physics,PN Junction Diode,1,7,0,0,1,1.0,Q4(a): What is P-N junction diode? Discuss its I-V characteristics.
+Physics,2022-Nov,Solid State Physics,Solar Cell,1,7,0,0,1,1.0,Q4(b): Explain the construction and working of solar cell with neat diagrams.
+Physics,2022-Nov,Solid State Physics,Hall Effect,1,7,0,0,1,1.0,Q5(a): Derive an expression for Hall coefficient and Hall voltage.
+Physics,2022-Nov,Solid State Physics,Blochs Theorem,1,7,0,0,1,1.0,Q8(c): Bloch's theorem
+Physics,2022-Nov,Lasers and Fiber Optics,Einstein Coefficients,1,7,0,0,1,1.0,Q5(b): Derive the relationship between Einstein A and B coefficients.
+Physics,2022-Nov,Lasers and Fiber Optics,He-Ne Laser,1,7,0,0,1,1.0,Q6(a): Explain the construction and working of He-Ne laser.
+Physics,2022-Nov,Lasers and Fiber Optics,Optical Fiber NA and Acceptance Angle,1,7,0,0,1,1.0,Q6(b): Explain numerical aperture of an optical fiber. Calculate NA for core 1.55 and cladding 1.50.
+Physics,2022-Nov,Lasers and Fiber Optics,Properties of Laser,1,7,0,0,1,1.0,Q8(d): Properties of Laser Light
+Physics,2022-Nov,Electromagnetism,Gauss and Stokes Theorem,1,7,0,0,1,1.0,Q7(a): State and explain Stoke's and Gauss theorem.
+Physics,2022-Nov,Electromagnetism,Maxwells Equations,1,7,0,0,1,1.0,Q7(b): Derive Maxwell equations in vacuum.
+Physics,2023-Jun,Quantum Mechanics,Heisenberg Uncertainty Principle,1,7,1,1,2,2.0,Q1(a): State and prove (elementary proof) Heisenberg's uncertainty principle.
+Physics,2023-Jun,Quantum Mechanics,Schrodinger Wave Equation,1,7,1,1,2,2.0,Q1(b): Derive time dependent and time independent Schrodinger wave equation.
+Physics,2023-Jun,Wave Optics,Mach-Zehnder Interferometer,1,7,1,1,2,2.0,Q2(a): Explain the working principle of Mach-Zehnder interferometer with suitable ray diagram.
+Physics,2023-Jun,Wave Optics,Rayleigh Criterion,1,7,0,0,1,1.0,Q2(b): Explain Rayleigh's criterion of resolution. Derive an expression for resolving power of a grating.
+Physics,2023-Jun,Solid State Physics,PN Junction Diode,1,7,1,1,2,2.0,Q3(a): Draw and explain V-I characteristic of P-N junction diode. Differentiate between Avalanche and Zener breakdown.
+Physics,2023-Jun,Solid State Physics,Kronig-Penney Model,1,7,0,0,1,1.0,Q3(b): Explain Kronig Penney model for periodic potential. Write the Schrodinger equation and discuss conclusion.
+Physics,2023-Jun,Lasers and Fiber Optics,Optical Fiber NA and Acceptance Angle,1,7,1,1,2,2.0,"Q4(a): Working principle of an optical fibre, how light propagates; define numerical aperture, population inversion, V-number."
+Physics,2023-Jun,Lasers and Fiber Optics,CO2 Laser,1,7,0,0,1,1.0,Q4(b): Explain construction and working of CO2 laser with suitable energy level diagram.
+Physics,2023-Jun,Solid State Physics,Zener Diode,1,7,0,0,1,1.0,Q5(a): Zener diode
+Physics,2023-Jun,Wave Optics,Newtons Rings,1,7,1,1,2,2.0,Q5(b): Newton's ring
+Physics,2023-Jun,Solid State Physics,Fermi Energy and Level,1,7,0,0,1,1.0,Q5(c): Intrinsic and Extrinsic semiconductor through Fermi level
+Physics,2023-Jun,Solid State Physics,Solar Cell,1,7,1,1,2,2.0,Q5(d): Solar cell
+Physics,2023-Jun,Electromagnetism,Continuity Equation,1,7,0,0,1,1.0,Q6(a): State and prove equation of continuity. Explain its significance.
+Physics,2023-Jun,Electromagnetism,Electric Field and Potential,1,7,0,0,1,1.0,Q6(b): Define electric field intensity. Find the expression for electric intensity due to infinite line charge.
+Physics,2023-Jun,Solid State Physics,Hall Effect,1,7,1,1,2,2.0,Q7(a): Explain Hall effect. Derive expression for Hall coefficient and Hall angle.
+Physics,2023-Jun,Quantum Mechanics,Physical Significance of Wave Function,1,7,1,1,2,2.0,Q7(b): Define wave function and state its properties. Derive energy and momentum operator.
+Physics,2023-Jun,Wave Optics,Youngs Double Slit Experiment,1,7,1,1,2,2.0,Q8(a): What is interference of light? Describe Young's experiment and derive expression of fringe width.
+Physics,2023-Jun,Lasers and Fiber Optics,Properties of Laser,1,7,1,1,2,2.0,Q8(b): Difference between spontaneous and stimulated emission. Applications of laser.
+Physics,2023-Dec,Quantum Mechanics,Heisenberg Uncertainty Principle,1,4,1,1,3,2.5,Q1(a): State and prove uncertainty principle.
+Physics,2023-Dec,Quantum Mechanics,Operators in Quantum Mechanics,1,4,0,0,1,1.0,Q1(b): Discuss the energy and momentum operator.
+Physics,2023-Dec,Quantum Mechanics,Schrodinger Wave Equation,1,6,1,1,3,2.5,Q1(c): Derive the time dependent Schrodinger wave equation.
+Physics,2023-Dec,Wave Optics,Superposition and Interference,2,8,0,0,1,1.0,Q2(a): Differentiate between division of amplitude and division of wavefront. || Q7(a): Define superposition of waves.
+Physics,2023-Dec,Wave Optics,Newtons Rings,1,4,1,1,3,2.5,"Q2(b): Newton's Ring: nth and (n+14)th ring diameters 0.42 cm and 0.70 cm, radius of curvature 100 cm: calculate wavelength of light."
+Physics,2023-Dec,Wave Optics,Michelson Interferometer,1,6,0,0,1,1.0,Q2(c): Explain Michelson's Interferometer experiment with labelled diagram and types of fringes.
+Physics,2023-Dec,Solid State Physics,Density of States,1,4,0,0,1,1.0,Q3(a): Write short notes on Density of State.
+Physics,2023-Dec,Solid State Physics,Fermi Energy and Level,1,4,1,1,2,2.0,Q3(b): Explain the Fermi level shifting in semiconductors.
+Physics,2023-Dec,Solid State Physics,Blochs Theorem,1,6,0,1,2,2.0,Q3(c): State and prove Bloch Theorem.
+Physics,2023-Dec,Lasers and Fiber Optics,Einstein Coefficients,1,4,0,1,2,2.0,Q4(a): Explain population inversion.
+Physics,2023-Dec,Lasers and Fiber Optics,Properties of Laser,2,8,1,1,3,2.5,Q4(b): Write the properties of LASER. || Q8(a): Write down the applications of LASER in engineering and medicine.
+Physics,2023-Dec,Lasers and Fiber Optics,He-Ne Laser,1,6,0,1,2,2.0,Q4(c): Discuss the working of He-Ne Laser with labelled diagram.
+Physics,2023-Dec,Electromagnetism,Electric Field and Potential,1,4,1,1,2,2.0,Q5(a): Explain the electrostatic potential for a charge distribution.
+Physics,2023-Dec,Electromagnetism,Vector Calculus Gradient and Divergence,1,4,0,0,1,1.0,"Q5(b): Define gradient of a scalar field, divergence of a vector field."
+Physics,2023-Dec,Electromagnetism,Gauss and Stokes Theorem,1,6,0,1,2,2.0,Q5(c): State and prove Stoke's Theorem.
+Physics,2023-Dec,Quantum Mechanics,Dual Nature of Matter,1,4,0,0,1,1.0,Q6(a): Explain Dual nature of light.
+Physics,2023-Dec,Quantum Mechanics,Group and Phase Velocity,1,4,0,1,2,2.0,Q6(b): Establish the relation between Vp and Vg.
+Physics,2023-Dec,Quantum Mechanics,Particle in a 1D Box,1,6,0,0,1,1.0,Q6(c): Prove that for one dimensional motion of a particle in a box psi_n = A sin(n pi x / L).
+Physics,2023-Dec,Wave Optics,Rayleigh Criterion,1,4,1,1,2,2.0,Q7(b): Explain the Rayleigh's criteria for resolving power.
+Physics,2023-Dec,Wave Optics,Youngs Double Slit Experiment,1,6,1,1,3,2.5,"Q7(c): Discuss Young's double slit experiment with labelled diagram, formula used and significance."
+Physics,2023-Dec,Lasers and Fiber Optics,Optical Fiber TIR,1,4,0,0,1,1.0,Q8(b): Write down the importance of total internal reflection in optical fiber.
+Physics,2023-Dec,Lasers and Fiber Optics,Optical Fiber NA and Acceptance Angle,1,6,1,1,3,2.5,Q8(c): Calculate numerical aperture and acceptance angle for optical fiber with core 1.45 and cladding 1.41.
+Physics,2024-Jun,Quantum Mechanics,Group and Phase Velocity,1,4,1,1,3,2.0,Q1(a): Define phase velocity and group velocity.
+Physics,2024-Jun,Quantum Mechanics,Heisenberg Uncertainty Principle,1,4,1,1,4,2.5,Q1(b): Explain uncertainty principle.
+Physics,2024-Jun,Quantum Mechanics,Schrodinger Wave Equation,1,6,1,1,4,2.5,Q1(c): Derive the time independent Schrodinger wave equation.
+Physics,2024-Jun,Wave Optics,Superposition and Interference,2,8,1,1,2,2.0,Q2(a): Define path difference and phase difference. || Q7(a): Differentiate between division of amplitude and division of wavefront.
+Physics,2024-Jun,Wave Optics,Diffraction Grating,1,4,0,0,2,1.0,Q2(b): Minimum number of lines in a grating to just resolve in second order lines of 5890 and 5896 angstrom.
+Physics,2024-Jun,Wave Optics,Single Slit Diffraction,1,6,0,0,1,1.0,Q2(c): Derive the expression for intensity due to diffraction at a single slit.
+Physics,2024-Jun,Solid State Physics,Fermi Energy and Level,1,4,1,1,3,2.5,Q3(a): Explain the Fermi level shifting in semiconductors.
+Physics,2024-Jun,Solid State Physics,Free Electron Theory,1,4,0,0,1,1.0,Q3(b): Discuss the free electron theory of motors (as printed).
+Physics,2024-Jun,Solid State Physics,Zener Diode,1,6,0,1,2,2.0,Q3(c): Draw the V-I characteristics of Zener diode.
+Physics,2024-Jun,Lasers and Fiber Optics,Properties of Laser,3,12,1,1,4,2.5,Q4(a): Explain the properties of LASER. || Q4(b): Find intensity of laser beam of 10 mW power and diameter 1.3 (as printed) assuming uniform intensity. || Q8(a): Write down the applications of LASER in Engineering and Medicine.
+Physics,2024-Jun,Lasers and Fiber Optics,Ruby Laser,1,6,0,0,1,1.0,Q4(c): Explain the working of Ruby laser with labelled diagram.
+Physics,2024-Jun,Electromagnetism,Vector Calculus Gradient and Divergence,1,4,1,1,2,2.0,Q5(a): Define gradient of a scalar field and divergence of a vector field.
+Physics,2024-Jun,Electromagnetism,Continuity Equation,1,4,0,1,2,2.0,Q5(b): State and prove continuity equation.
+Physics,2024-Jun,Electromagnetism,Maxwells Equations,1,6,0,0,2,1.0,Q5(c): State and explain Maxwell's equation in vacuum and non conducting medium.
+Physics,2024-Jun,Quantum Mechanics,Operators in Quantum Mechanics,1,4,1,1,2,2.0,Q6(a): Discuss the energy and momentum operator.
+Physics,2024-Jun,Quantum Mechanics,Dual Nature of Matter,1,4,1,1,2,2.0,Q6(b): Explain the Dual nature of matter.
+Physics,2024-Jun,Quantum Mechanics,Particle in a 1D Box,1,6,1,1,2,2.0,Q6(c): Prove that for one dimensional motion of a particle in a box psi_n = A sin(n pi x / L).
+Physics,2024-Jun,Wave Optics,Newtons Rings,1,4,1,1,4,2.5,"Q7(b): Newton's ring: nth and (n+14)th ring diameters 0.42 cm and 0.70 cm, radius 100 cm: calculate wavelength."
+Physics,2024-Jun,Wave Optics,Michelson Interferometer,1,6,1,1,2,2.0,Q7(c): Explain Michelson's interferometer experiment with labelled diagram and types of fringes.
+Physics,2024-Jun,Lasers and Fiber Optics,Optical Fiber TIR,1,4,1,1,2,2.0,Q8(b): Write down the importance of total internal reflection in optical fiber.
+Physics,2024-Jun,Lasers and Fiber Optics,Optical Fiber NA and Acceptance Angle,1,6,1,1,4,2.5,Q8(c): Calculate numerical aperture and acceptance angle for optical fiber with core 1.45 and cladding 1.41.
+Physics,2024-Dec,Quantum Mechanics,Particle in a 1D Box,1,7,1,1,3,2.5,Q1(a): Deduce the energy eigenvalues and wave function of a particle moving in one dimensional box.
+Physics,2024-Dec,Quantum Mechanics,Heisenberg Uncertainty Principle,1,7,1,1,5,2.5,Q1(b): Explain the Heisenberg's uncertainty principle in detail.
+Physics,2024-Dec,Wave Optics,Single Slit Diffraction,1,7,1,1,2,2.0,Q2(a): Explain the Fraunhofer diffraction due to single slit with necessary analysis.
+Physics,2024-Dec,Wave Optics,Newtons Rings,1,7,1,1,5,2.5,Q2(b): How the Newton's rings are formed? Deduce the expression for diameter of dark and bright fringes.
+Physics,2024-Dec,Solid State Physics,PN Junction Diode,1,7,0,0,3,1.0,"Q3(a): What is P-N junction diode, explain its working and discuss its V-I characteristics."
+Physics,2024-Dec,Solid State Physics,Fermi Energy and Level,1,7,1,1,4,2.5,Q3(b): Explain the variation of Fermi level in N-type semiconductor with concentration and temperature.
+Physics,2024-Dec,Lasers and Fiber Optics,He-Ne Laser,1,7,0,1,3,2.0,Q4(a): Explain the construction and working of He-Ne Laser.
+Physics,2024-Dec,Lasers and Fiber Optics,Optical Fiber NA and Acceptance Angle,1,7,1,1,5,2.5,Q4(b): Deduce expression for acceptance angle of optical fiber. Find acceptance angle for core 1.75 and cladding 1.70.
+Physics,2024-Dec,Electromagnetism,Continuity Equation,1,7,1,1,3,2.0,"Q5(a): Starting from charge conservation, derive the continuity equation for current densities in a conducting medium with all assumptions."
+Physics,2024-Dec,Electromagnetism,Electric Field and Potential,1,7,0,1,3,2.0,Q5(b): Derive the electric field and electrostatic potential for a charge distribution.
+Physics,2024-Dec,Quantum Mechanics,Free Particle and Wave Packets,1,7,0,0,1,1.0,Q6(a): Discuss the Free Particle Wave Function and Wave Packets.
+Physics,2024-Dec,Lasers and Fiber Optics,Properties of Laser,1,7,1,1,5,2.5,Q6(b): What is LASER? Discuss the properties of LASER light.
+Physics,2024-Dec,Solid State Physics,Hall Effect,1,7,0,0,3,1.0,Q7(a): Deduce an expression for Hall coefficient and Hall voltage.
+Physics,2024-Dec,Electromagnetism,Gauss and Stokes Theorem,1,7,0,1,3,2.0,Q7(b): State and derive the divergence (Gauss) theorem and Stoke's theorem.
+Physics,2024-Dec,Electromagnetism,Poynting Vector,1,7,0,0,1,1.0,Q8(a): Poynting vector
+Physics,2024-Dec,Wave Optics,Youngs Double Slit Experiment,1,7,0,1,4,2.0,Q8(b): Interference and Young's double slit experiment
+Physics,2024-Dec,Solid State Physics,Kronig-Penney Model,1,7,0,0,2,1.0,Q8(c): Kronig Penney Model
+Physics,2024-Dec,Lasers and Fiber Optics,V-Number,1,7,0,0,1,1.0,Q8(d): V-number
+Physics,2025-Jun,Quantum Mechanics,Schrodinger Wave Equation,1,7,0,1,5,2.0,Q1(a): Derive time dependent and time independent Schrodinger wave equation.
+Physics,2025-Jun,Quantum Mechanics,Physical Significance of Wave Function,1,7,0,0,3,1.0,Q1(b): Discuss the physical significance of wave function.
+Physics,2025-Jun,Wave Optics,Mach-Zehnder Interferometer,1,7,0,0,3,1.0,Q2(a): Describe the construction and working of Mach-Zehnder interferometer.
+Physics,2025-Jun,Wave Optics,Superposition and Interference,1,7,0,1,3,2.0,Q2(b): What is superposition of wave and interference of light by amplitude splitting?
+Physics,2025-Jun,Lasers and Fiber Optics,Optical Fiber NA and Acceptance Angle,1,7,1,1,6,2.5,Q3(a): Explain the numerical aperture and acceptance angle of optical fiber.
+Physics,2025-Jun,Lasers and Fiber Optics,Ruby Laser,1,7,0,1,2,2.0,Q3(b): Explain the construction and working of Ruby laser with neat diagram.
+Physics,2025-Jun,Electromagnetism,Maxwells Equations,1,7,0,1,3,2.0,Q4(a): Explain Maxwell's equations in vacuum.
+Physics,2025-Jun,Electromagnetism,Dielectric Polarization,1,7,0,0,1,1.0,Q4(b): Write a note on different types of polarization in dielectric materials.
+Physics,2025-Jun,Electromagnetism,Continuity Equation,1,7,1,1,4,2.5,"Q5(a): Starting from charge conservation, derive the continuity equation for current densities in a conducting medium."
+Physics,2025-Jun,Lasers and Fiber Optics,Einstein Coefficients,1,7,0,0,3,1.0,Q5(b): What are the Einstein coefficients? Derive the relationship between A and B.
+Physics,2025-Jun,Wave Optics,Rayleigh Criterion,1,7,0,0,3,1.0,Q6(a): What is the importance of Rayleigh criteria. Explain Rayleigh criterion for limit of resolution.
+Physics,2025-Jun,Lasers and Fiber Optics,CO2 Laser,1,7,0,0,2,1.0,Q6(b): Explain construction and working of CO2 laser with suitable energy level diagram.
+Physics,2025-Jun,Solid State Physics,Zener Diode,1,7,0,1,3,2.0,Q7(a): What is Zener diode? Discuss its V-I characteristics.
+Physics,2025-Jun,Wave Optics,Michelson Interferometer,1,7,0,1,3,2.0,Q7(b): Explain in detail the working of Michelson's interferometer.
+Physics,2025-Jun,Solid State Physics,Solar Cell,1,5,0,0,3,1.0,Q8(a): Solar cell (all three notes compulsory)
+Physics,2025-Jun,Solid State Physics,Hall Effect,1,4,1,1,4,2.0,Q8(b): Hall effect
+Physics,2025-Jun,Solid State Physics,Blochs Theorem,1,5,0,0,3,1.0,Q8(c): Bloch's theorem
+Physics,2025-Dec,Quantum Mechanics,Particle in a 1D Box,2,14,0,1,4,2.0,Q1(a): Explain wave nature of particles. Derive time-independent Schrodinger equation for particle in 1-D potential box and write wavefunction. || Q1(b): Particle of mass 9.11e-31 kg in 1-D box of width 10 nm: energy in the first three excited states.
+Physics,2025-Dec,Wave Optics,Newtons Rings,2,14,0,1,6,2.0,"Q2(a): Describe how Newton's ring experiment can be used to determine the refractive index of a liquid. || Q8(a): Newton's rings in reflected light 6000 A, 10th dark ring diameter 0.50 cm: find radius of curvature of lens and thickness of the film."
+Physics,2025-Dec,Wave Optics,Rayleigh Criterion,1,7,1,1,4,2.0,Q2(b): Explain Rayleigh criterion; resolving power of plane transmission grating; relation between resolving and dispersive power.
+Physics,2025-Dec,Solid State Physics,Hall Effect,1,7,1,1,5,2.5,Q3(a): Explain Hall effect and derive expression for Hall voltage. Discuss its application.
+Physics,2025-Dec,Solid State Physics,Fermi Energy and Level,1,7,0,1,5,2.0,Q3(b): Explain Fermi level for intrinsic and extrinsic semiconductors. Discuss density of states and Bloch's theorem.
+Physics,2025-Dec,Lasers and Fiber Optics,Einstein Coefficients,1,7,1,1,4,2.0,Q4(a): Derive relation between Einstein's coefficients A and B and explain population inversion.
+Physics,2025-Dec,Lasers and Fiber Optics,He-Ne Laser,1,7,0,1,4,2.0,Q4(b): Explain the construction and working of He-Ne laser with suitable diagram.
+Physics,2025-Dec,Electromagnetism,Poynting Vector,1,7,0,1,2,2.0,Q5(a): Prove the Poynting theorem and explain physical significance of each term.
+Physics,2025-Dec,Electromagnetism,Maxwells Equations,1,7,1,1,4,2.0,Q5(b): Derive Maxwell's equations in vacuum.
+Physics,2025-Dec,Quantum Mechanics,Heisenberg Uncertainty Principle,1,7,0,1,6,2.0,Q6(a): Discuss uncertainty principle. Derive relation between group velocity and phase velocity for a free particle.
+Physics,2025-Dec,Lasers and Fiber Optics,Optical Fiber NA and Acceptance Angle,2,14,1,1,7,2.5,"Q6(b): Calculate NA, acceptance angle, critical angle and acceptance cone for fibre with RI 1.55 (core) and 1.50 (cladding). || Q7(a): Explain acceptance angle and acceptance cone of optical fiber. Derive expression for them."
+Physics,2025-Dec,Wave Optics,Single Slit Diffraction,1,7,0,1,3,2.0,Q7(b): Discuss Fraunhofer diffraction at a single slit. Show first subsidiary maximum is about 4.5% of principal maximum.
+Physics,2025-Dec,Wave Optics,Michelson Interferometer,1,7,1,1,4,2.0,Q8(b): Explain Michelson interferometer and derive expression for fringe shift due to displacement of mirror.
+Physics,2026-Jun,Quantum Mechanics,Particle in a 1D Box,1,7,1,1,5,2.0,Q1(a): Explain the Particle in a One-Dimensional Box and derive expressions for energy eigen values and eigen functions.
+Physics,2026-Jun,Quantum Mechanics,Schrodinger Wave Equation,1,7,0,1,6,2.0,Q1(b): Derive the Time-Independent Schrodinger Equation.
+Physics,2026-Jun,Quantum Mechanics,Group and Phase Velocity,1,7,0,0,4,1.0,Q2(a): Derive the relationship between Group Velocity and Phase Velocity for matter waves.
+Physics,2026-Jun,Wave Optics,Superposition and Interference,1,7,0,1,4,2.0,Q2(b): Explain principle of superposition of waves and derive conditions for constructive and destructive interference.
+Physics,2026-Jun,Wave Optics,Michelson Interferometer,1,7,1,1,5,2.5,Q3(a): Describe the construction and working of a Michelson Interferometer and mention its applications.
+Physics,2026-Jun,Wave Optics,Youngs Double Slit Experiment,1,7,0,0,5,1.0,Q3(b): Describe Young's Double Slit Experiment (YDSE) and derive the expression for fringe width.
+Physics,2026-Jun,Solid State Physics,Blochs Theorem,1,7,0,1,4,2.0,Q4(a): State and explain Bloch's Theorem.
+Physics,2026-Jun,Solid State Physics,Solar Cell,1,7,0,1,4,2.0,"Q4(b): Describe the construction, working principle and applications of a Solar Cell."
+Physics,2026-Jun,Solid State Physics,Fermi Energy and Level,1,7,1,1,6,2.0,Q5(a): Define Fermi Energy and Fermi Level. Explain the Fermi level in intrinsic and extrinsic semiconductors.
+Physics,2026-Jun,Lasers and Fiber Optics,CO2 Laser,1,7,0,1,3,2.0,"Q5(b): Explain the construction, working and applications of the CO2 laser."
+Physics,2026-Jun,Lasers and Fiber Optics,Properties of Laser,1,7,0,0,6,1.0,"Q6(a): Discuss the properties of laser beams: monochromaticity, coherence, directionality and brightness."
+Physics,2026-Jun,Lasers and Fiber Optics,Optical Fiber NA and Acceptance Angle,1,7,1,1,8,2.5,Q6(b): Derive the expression for the Acceptance Angle and Numerical Aperture (NA) of an optical fiber.
+Physics,2026-Jun,Electromagnetism,Gauss and Stokes Theorem,1,7,0,0,4,1.0,Q7(a): State and explain Gauss's Divergence Theorem with its applications.
+Physics,2026-Jun,Electromagnetism,Electric Field and Potential,1,7,0,0,4,1.0,Q7(b): Calculate the electric field and electrostatic potential due to a continuous charge distribution.
+Physics,2026-Jun,Electromagnetism,Continuity Equation,1,7,0,1,5,2.0,Q8(a): Derive the Continuity Equation.
+Physics,2026-Jun,Lasers and Fiber Optics,V-Number,1,7,0,0,2,1.0,Q8(b): V-number
+Physics,2026-Jun,Solid State Physics,Kronig-Penney Model,1,7,0,0,3,1.0,Q8(c): Kronig-Penney Model
+Physics,2026-Jun,Wave Optics,Diffraction Grating,1,7,0,0,3,1.0,Q8(d): Grating equation
+English,2022-Jun,Grammar and Vocabulary,Directed Grammar Transformations,1,14,0,0,1,1.0,"Q1: Do as directed: indirect speech, verb agreement, punctuation, preposition, article, change the voice, identify the error"
+English,2022-Jun,Communication Fundamentals,Non-Verbal Communication,1,7,0,0,1,1.0,Q2(a): What do you understand by non-verbal communication? Give examples.
+English,2022-Jun,Communication Fundamentals,Process of Communication,1,7,0,0,1,1.0,Q2(b): Explain briefly about the Process of communication.
+English,2022-Jun,Technical Writing,Precis Writing,1,7,0,0,1,1.0,Q3(a): What points should be reminded while precising a paragraph?
+English,2022-Jun,Communication Fundamentals,Barriers to Communication,1,7,0,0,1,1.0,Q3(b): Discuss barriers to communication. What are the different ways to overcome barriers to communication?
+English,2022-Jun,Business Correspondence,Job Application and Resume,1,7,0,0,1,1.0,Q4(a): Write a covering letter to be sent along with your Resume for the position of Management Trainee advertised by Bharath Dynamics Limited (address to General Manager HRD).
+English,2022-Jun,Reading Skills,Reading Comprehension Techniques,2,14,0,0,1,1.0,Q4(b): What are the techniques for improve reading comprehension? || Q6(a): What are the sub skills of reading? Illustrate with examples.
+English,2022-Jun,Technical Writing,Report Writing,3,21,0,0,1,1.0,Q5(a): What are the essential parts of a report written in manuscript format? Explain each part. || Q6(b): Discuss the essential features of a technical report. || Q8(a): Write a report on fire accident occurred in drug industry.
+English,2022-Jun,Technical Writing,Essay Writing,1,7,0,0,1,1.0,Q5(b): Explain types of essay writing with examples.
+English,2022-Jun,Business Correspondence,Business Letters,1,7,0,0,1,1.0,Q7(a): Write a letter of complaint to the Chief Medical Officer ABC Hospital Mumbai regarding poor medical services by the staff.
+English,2022-Jun,Business Correspondence,Email Writing,1,7,0,0,1,1.0,Q7(b): Write an E-mail to your friend discussing on exam schedule.
+English,2022-Jun,Communication Fundamentals,Seven Cs of Communication,1,7,0,0,1,1.0,Q8(b): What are 7 C's of communication? Explain.
+English,2022-Nov,Grammar and Vocabulary,Directed Grammar Transformations,1,14,1,1,2,2.0,"Q1: Do as directed: direct speech, verb agreement, punctuation, preposition, article, change the voice, identify the error"
+English,2022-Nov,Communication Fundamentals,Significance of Communication,2,14,0,0,1,1.0,Q2(a): Write a note on significance of communication. || Q3(a): Write the importance of communication for technical students.
+English,2022-Nov,Communication Fundamentals,Non-Verbal Communication,1,7,1,1,2,2.0,Q2(b): Mention the difference between verbal and non-verbal communication.
+English,2022-Nov,Communication Fundamentals,Seven Cs of Communication,1,7,1,1,2,2.0,Q3(b): Explain briefly 7 C's of Communication with examples.
+English,2022-Nov,Technical Writing,Report Writing,2,14,1,1,2,2.0,Q4(a): Write a note on features of a good report. || Q6(b): Elucidate the difference between laboratory report and progress report.
+English,2022-Nov,Reading Skills,Reading Comprehension Techniques,1,7,1,1,2,2.0,Q4(b): Give some important points to improve reading comprehension skills.
+English,2022-Nov,Technical Writing,Precis Writing,1,7,1,1,2,2.0,Q5(a): What is writing precisely and mention the various steps to be followed in writing precise?
+English,2022-Nov,Business Correspondence,Email Writing,1,7,1,1,2,2.0,Q5(b): Explain the precautions that should be taken while writing an e-mail.
+English,2022-Nov,Technical Writing,Essay Writing,1,7,1,1,2,2.0,Q6(a): Briefly explain the types of essay writing with examples.
+English,2022-Nov,Business Correspondence,Business Letters,2,14,1,1,2,2.0,Q7(a): Write the importance of business letter and explain parts and layout of business letters. || Q8(b): How many ways we could do business correspondence? Explain.
+English,2022-Nov,Business Correspondence,Job Application and Resume,1,7,1,1,2,2.0,Q7(b): Submit a letter of application along with your resume for the post of software engineer in HCL Bangalore.
+English,2022-Nov,Communication Fundamentals,Barriers to Communication,1,7,1,1,2,2.0,Q8(a): Explain what are the barriers to communication and how can we overcome them?
+English,2023-Jun,Grammar and Vocabulary,Sentence Types,1,7,0,0,1,1.0,"Q1(a): Identify sentences as Declarative, Interrogative, Exclamatory or Imperative."
+English,2023-Jun,Grammar and Vocabulary,Directed Grammar Transformations,1,7,1,1,3,2.5,"Q1(b): As per instructions in brackets: articles, indirect speech, verb form, preposition, passive voice."
+English,2023-Jun,Grammar and Vocabulary,Synonyms and Antonyms,1,7,0,0,1,1.0,"Q2(a): Give the synonyms of the following words (Endure, Horror, Contribute, Notable...)."
+English,2023-Jun,Grammar and Vocabulary,Prefixes and Suffixes,1,7,0,0,1,1.0,Q2(b): Put the words in brackets in the appropriate form (use prefixes or suffixes).
+English,2023-Jun,Communication Fundamentals,Seven Cs of Communication,1,7,1,1,3,2.5,Q3(a): Describe the seven C's of effective Communication.
+English,2023-Jun,Communication Fundamentals,Barriers to Communication,1,7,1,1,3,2.5,Q3(b): What are the barriers to communications? Describe the methods for overcoming the barriers to communication?
+English,2023-Jun,Technical Writing,Precis Writing,1,7,1,1,3,2.5,Q4(a): Write a short note on Precise writing and precis.
+English,2023-Jun,Technical Writing,Stages of Writing,1,7,0,0,1,1.0,Q4(b): What is drafting and editing in writing? What is the importance of drafting and editing your writing?
+English,2023-Jun,Business Correspondence,Business Letters,2,14,1,1,3,2.5,Q5(a): Write the importance of Business Letters in detail. || Q5(b): What is a letter of complaint? What are the characteristics of writing a letter of complaint? || Q7(b): You are Sneha. Write an application to the Sub-division officer (telephones) about the complaint of your telephone disorders.
+English,2023-Jun,Technical Writing,Report Writing,4,28,1,1,3,2.5,Q6(a): What are the features of a news report? What are the elements and structure of news report? || Q8(a): Report of trouble || Q8(b): Features of writing a good Report || Q8(c): Progress Report
+English,2023-Jun,Communication Fundamentals,Significance of Communication,1,7,1,1,2,2.0,Q6(b): List five reasons why communication skills are important for you?
+English,2023-Jun,Technical Writing,Technical Definition and Description,1,7,0,0,1,1.0,Q7(a): Why is technical definition created? What are the elements of technical definition?
+English,2023-Jun,Business Correspondence,Email Writing,1,7,1,1,3,2.5,Q8(d): E-mail and Tender
+English,2023-Jun,Business Correspondence,Tenders and Quotations,1,7,0,0,1,1.0,Q8(d): E-mail and Tender
+English,2023-Dec,Grammar and Vocabulary,Active and Passive Voice,1,7,0,0,1,1.0,Q1(a): As per direction in brackets: change into passive voice / indirect speech (7 sentences).
+English,2023-Dec,Grammar and Vocabulary,Subject-Verb Agreement,1,7,0,0,1,1.0,Q1(b): Choose the correct form of the verb that agrees with the subject.
+English,2023-Dec,Grammar and Vocabulary,Synonyms and Antonyms,1,7,1,1,2,2.0,"Q2(a): Write down the antonyms (Knowledge, better, regular...) and synonyms (Amazing, Begin, Clam...)."
+English,2023-Dec,Reading Skills,Reading Comprehension Passage,1,7,0,0,1,1.0,Q2(b): Read the Robert Bruce and the spider passage and answer the questions.
+English,2023-Dec,Communication Fundamentals,Process of Communication,1,7,0,0,2,1.0,Q3(a): Describe the process/cycle of Communication. Give difference between one-way and two-way Communication.
+English,2023-Dec,Communication Fundamentals,Written Communication,1,7,0,0,1,1.0,Q3(b): Explain the advantages and disadvantages of written communication.
+English,2023-Dec,Technical Writing,Report Writing,3,21,1,1,4,2.5,Q4(a): Give difference between laboratory report and progress report. || Q7(b): What is report writing? What are the structural features of report writing? || Q8(c): Laboratory Report
+English,2023-Dec,Technical Writing,Stages of Writing,1,7,1,1,2,2.0,Q4(b): What do you mean by planning drafting and editing? What are the stages of planning drafting editing?
+English,2023-Dec,Business Correspondence,Job Application and Resume,1,7,0,1,3,2.0,Q5(a): Write the contents of a good resume in details.
+English,2023-Dec,Business Correspondence,Email Writing,1,7,1,1,4,2.5,Q5(b): What do CC and BCC mean? What are the basics of email? Explain.
+English,2023-Dec,Business Correspondence,Tenders and Quotations,2,14,1,1,2,2.0,Q6(a): Draft a tender notice for construction of a workshop building of a new polytechnic costing Rs. 80 lakhs. || Q6(b): Give the difference between calling quotation and sending quotation in detail.
+English,2023-Dec,Technical Writing,Technical Definition and Description,1,7,1,1,2,2.0,Q7(a): What is technical definition and technical description? What are technical definition terms? Explain.
+English,2023-Dec,Communication Fundamentals,Non-Verbal Communication,1,7,0,1,3,2.0,Q8(a): Non verbal Communication
+English,2023-Dec,Business Correspondence,Business Letters,1,7,1,1,4,2.5,Q8(b): Complaint
+English,2023-Dec,Technical Writing,Precis Writing,1,7,1,1,4,2.5,Q8(d): Precise Writing
+English,2024-Jun,Grammar and Vocabulary,Sentence Types,1,7,0,1,2,2.0,"Q1(a): Determine whether each statement is imperative, declarative, interrogative or exclamatory."
+English,2024-Jun,Grammar and Vocabulary,Directed Grammar Transformations,1,7,0,1,4,2.0,"Q1(b): As instructed in the brackets respond: was/were, article, is/are, know/knows, debates/debate, through/in."
+English,2024-Jun,Grammar and Vocabulary,Synonyms and Antonyms,1,7,1,1,3,2.5,Q2(a): What is the synonyms and antonyms give five examples?
+English,2024-Jun,Grammar and Vocabulary,Prefixes and Suffixes,1,7,0,1,2,2.0,Q2(b): What is the difference between a prefix and a suffix? Give examples.
+English,2024-Jun,Communication Fundamentals,Significance of Communication,2,14,0,1,3,2.0,Q3(a): What is the importance of communication to students? Explain. || Q6(b): Provide five reasons why you believe that effective communication is essential.
+English,2024-Jun,Communication Fundamentals,Barriers to Communication,1,7,0,1,4,2.0,Q3(b): What obstacles exist in the way of communication? Explain the strategies for getting through the obstacles to communication.
+English,2024-Jun,Technical Writing,Precis Writing,1,7,1,1,5,2.5,Q4(a): Write a brief essay about precis and precise writing.
+English,2024-Jun,Technical Writing,Report Writing,4,28,1,1,5,2.5,Q4(b): What is the main purpose of progress report? Explain it. || Q6(a): Which characteristics distinguish a news report? What components and formats make up a news report? || Q8(a): Trouble report || Q8(d): Structure of a formal report
+English,2024-Jun,Business Correspondence,Business Letters,2,14,1,1,5,2.5,"Q5(a): Write a detailed essay about the significance of business letters. || Q7(b): Write a letter to enquire about a Spanish learning course (details, fees, duration) from institute Learn a Language; sign as Kritika/Kartik."
+English,2024-Jun,Business Correspondence,Tenders and Quotations,1,7,1,1,3,2.5,Q5(b): What is the difference between limited and open tender? Describe.
+English,2024-Jun,Technical Writing,Technical Definition and Description,1,7,1,1,3,2.5,Q7(a): What motivates the creation of technical definitions? What comprise a technical definition?
+English,2024-Jun,Business Correspondence,Job Application and Resume,1,7,1,1,4,2.0,Q8(b): Guidelines for writing resume
+English,2024-Jun,Technical Writing,Stages of Writing,1,7,1,1,3,2.5,Q8(c): Drafting and Editing
+English,2024-Dec,Grammar and Vocabulary,Active and Passive Voice,1,7,0,1,2,2.0,Q1(a): Change the below sentences from Passive voice to Active voice (7 sentences).
+English,2024-Dec,Grammar and Vocabulary,Subject-Verb Agreement,1,7,0,1,2,2.0,Q1(b): Select the verb tense that corresponds with the subject correctly.
+English,2024-Dec,Grammar and Vocabulary,Prefixes and Suffixes,1,7,1,1,3,2.0,Q2(a): Add the correct prefix or suffix to the word in parenthesis to complete the sentences.
+English,2024-Dec,Grammar and Vocabulary,Synonyms and Antonyms,1,7,1,1,4,2.5,"Q2(b): Write the antonyms of: Enormous, Exodus, Mortal, Ignorant, Occupied, Abounds, Feasibility."
+English,2024-Dec,Communication Fundamentals,Written Communication,1,7,0,1,2,2.0,Q3(a): Describe the benefits and drawbacks of written communication.
+English,2024-Dec,Communication Fundamentals,Process of Communication,1,7,0,1,3,2.0,Q3(b): Explain the communication cycle and process. What makes one-way and two-way communication different?
+English,2024-Dec,Technical Writing,Stages of Writing,1,7,1,1,4,2.5,"Q4(a): What is planning, drafting and editing? Explain in details."
+English,2024-Dec,Technical Writing,Report Writing,3,21,1,1,6,2.5,Q4(b): What is the introduction of a lab report? How to write a lab report? || Q7(a): How do you write a trouble report? Explain the structure of a report and its purpose.
+English,2024-Dec,Communication Fundamentals,Non-Verbal Communication,1,7,0,1,4,2.0,Q5(a): Give difference between verbal and non-verbal communication.
+English,2024-Dec,Business Correspondence,Tenders and Quotations,2,14,1,1,4,2.5,Q5(b): What are Tender issues? Why is tender needed? Give answer. || Q8(c): Calling Quotation
+English,2024-Dec,Reading Skills,Reading Comprehension Techniques,1,7,0,0,3,1.0,Q6(a): Why reading comprehension is important? How to improve comprehension?
+English,2024-Dec,Grammar and Vocabulary,Sentence Structure,1,7,0,0,1,1.0,Q6(b): What is the most common sentence structure? What are the elements of a sentence? Write.
+English,2024-Dec,Business Correspondence,Business Letters,1,7,1,1,6,2.5,Q7(b): Write a letter describing your unsatisfactory stay at hotel Ashoka & Co Dehradun with relevant suggestions (Vivan/Priyal Joshi).
+English,2024-Dec,Technical Writing,Precis Writing,1,7,1,1,6,2.5,Q8(a): Precise writing
+English,2024-Dec,Business Correspondence,Job Application and Resume,1,7,1,1,5,2.5,Q8(b): Guidelines for writing Resume
+English,2024-Dec,Technical Writing,Technical Definition and Description,1,7,1,1,4,2.5,Q8(d): Technical Description
+English,2025-Jun,Grammar and Vocabulary,Active and Passive Voice,1,7,1,1,3,2.0,Q1(a): Change the following sentences into active voice or into passive voice (7 sentences).
+English,2025-Jun,Grammar and Vocabulary,Subject-Verb Agreement,1,7,1,1,3,2.0,"Q1(b): Add the correct prefix or suffix to the word in parenthesis (items are verb-form choices: pay/paid, run/runs, cut/cutting, go/goes, work/works, went, wrote)."
+English,2025-Jun,Grammar and Vocabulary,Prefixes and Suffixes,1,7,1,1,4,2.5,Q2(a): Fill in the blanks with right prefix/suffix.
+English,2025-Jun,Grammar and Vocabulary,Synonyms and Antonyms,1,7,1,1,5,2.5,"Q2(b): Write antonyms of: Before, Poor, Short, Tight, Noisy, Tidy, Dead."
+English,2025-Jun,Communication Fundamentals,Process of Communication,1,7,1,1,4,2.0,"Q3(a): Define communication, explain process of communication."
+English,2025-Jun,Communication Fundamentals,Written Communication,1,7,1,1,3,2.0,Q3(b): How written communication is better than oral communication?
+English,2025-Jun,Technical Writing,Paragraph Writing,1,7,0,0,1,1.0,Q4(a): Write a paragraph on disadvantages of Social Media.
+English,2025-Jun,Technical Writing,Precis Writing,1,7,1,1,7,2.5,Q4(b): Write a precis of the given passage on punctuality.
+English,2025-Jun,Business Correspondence,Business Letters,2,14,1,1,7,2.5,Q5(a): Write different qualities of a good business letter. || Q8(c): Parts and layout of business letter
+English,2025-Jun,Business Correspondence,Job Application and Resume,1,7,1,1,6,2.5,Q5(b): Draft a job application letter with resume for a suitable post as advertised in a newspaper.
+English,2025-Jun,Business Correspondence,Email Writing,2,14,0,0,5,1.0,"Q6(a): You are Mohan, Junior Software Developer at Innovative Software Developer, Andheri East Mumbai: write an email to your HR Manager to grant sick leave for a week. || Q8(a): Email etiquette"
+English,2025-Jun,Communication Fundamentals,Non-Verbal Communication,1,7,1,1,5,2.0,Q6(b): Explain importance of body language and gestures in the process of communication.
+English,2025-Jun,Communication Fundamentals,Barriers to Communication,1,7,0,1,5,2.0,Q7(a): Define barriers of communication. Explain any two barriers of communication.
+English,2025-Jun,Communication Fundamentals,Seven Cs of Communication,1,7,0,0,4,1.0,Q7(b): How to make communication effective?
+English,2025-Jun,Reading Skills,Reading Comprehension Techniques,1,7,1,1,4,2.0,"Q8(d): SQ3R, reading technique"
+English,2025-Dec,Grammar and Vocabulary,Subject-Verb Agreement,1,7,1,1,4,2.5,Q1(a): Explain subject-verb agreement with suitable examples.
+English,2025-Dec,Grammar and Vocabulary,Articles and Prepositions,1,7,0,0,1,1.0,Q1(b): Explain the correct use of articles with suitable examples.
+English,2025-Dec,Grammar and Vocabulary,Direct and Indirect Speech,1,7,0,0,1,1.0,Q2(a): Explain reported speech with suitable examples.
+English,2025-Dec,Grammar and Vocabulary,Active and Passive Voice,1,7,1,1,4,2.5,Q2(b): Differentiate between active and passive voice with illustrations.
+English,2025-Dec,Grammar and Vocabulary,Prefixes and Suffixes,1,7,1,1,5,2.5,Q3(a): Explain prefixes and suffixes used in English vocabulary with five examples for each.
+English,2025-Dec,Grammar and Vocabulary,Synonyms and Antonyms,1,7,1,1,6,2.5,Q3(b): Write short notes on synonyms and antonyms and write five examples for each.
+English,2025-Dec,Reading Skills,Reading Comprehension Techniques,2,14,1,1,5,2.5,Q4(a): What is reading comprehension? || Q4(b): Explain methods to improve reading comprehension skills.
+English,2025-Dec,Communication Fundamentals,Significance of Communication,1,7,0,0,4,1.0,Q5(a): Define communication and discuss its importance for technical students.
+English,2025-Dec,Communication Fundamentals,Process of Communication,1,7,1,1,5,2.5,Q5(b): Explain the process of communication with a neat diagram.
+English,2025-Dec,Communication Fundamentals,Non-Verbal Communication,1,7,1,1,6,2.5,Q6(a): Explain non-verbal communication with examples.
+English,2025-Dec,Communication Fundamentals,Barriers to Communication,1,7,1,1,6,2.0,Q6(b): Discuss barriers to communication and methods to overcome them.
+English,2025-Dec,Technical Writing,Stages of Writing,1,7,0,1,5,2.0,"Q7(a): Explain the steps involved in planning, drafting and editing."
+English,2025-Dec,Technical Writing,Precis Writing,1,7,1,1,8,2.5,Q7(b): Write a short note on precis writing or technical description (either/or inside the part).
+English,2025-Dec,Technical Writing,Report Writing,1,7,0,1,7,2.0,Q8(a): Explain the structure of a formal report.
+English,2025-Dec,Business Correspondence,Job Application and Resume,1,7,1,1,7,2.5,Q8(b): Write short notes on resume writing and business letters.
+English,2026-Jun,Grammar and Vocabulary,Sentence Types,1,7,0,0,3,1.0,"Q1(a): Classify the following sentences according to their type: Declarative, Interrogative, Imperative, Exclamatory."
+English,2026-Jun,Grammar and Vocabulary,Subject-Verb Agreement,1,7,1,1,5,2.5,Q1(b): Choose the correct verb from the options given in brackets to complete each sentence.
+English,2026-Jun,Reading Skills,Reading Comprehension Passage,1,7,0,0,2,1.0,"Q2(a): Read the passage on communication skills and answer the questions (main idea, title, antonyms, find words)."
+English,2026-Jun,Grammar and Vocabulary,Synonyms and Antonyms,1,7,1,1,7,2.5,"Q2(b): Write the synonyms of: Accurate, Bright, Brilliant, Friendly, Essential, Support, Rapid."
+English,2026-Jun,Communication Fundamentals,Seven Cs of Communication,1,7,0,1,5,2.0,Q3(a): Discuss the principles of the Seven C's of Effective Communication.
+English,2026-Jun,Communication Fundamentals,Written Communication,1,7,0,1,4,2.0,"Q3(b): Describe the importance, advantages and disadvantages of written communication."
+English,2026-Jun,Technical Writing,Precis Writing,1,7,1,1,9,2.5,Q4(a): Explain the concepts of Precise Writing and Precis Writing.
+English,2026-Jun,Technical Writing,Stages of Writing,1,7,1,1,6,2.0,"Q4(b): Describe the stages of planning, drafting and editing involved in effective writing."
+English,2026-Jun,Business Correspondence,Tenders and Quotations,1,7,0,0,5,1.0,Q5(a): What is a tender? Explain its purpose and essential components in business communication.
+BEEE,2022-Jun,DC Circuits,KCL and KVL,1,7,0,0,1,1.0,Q1(a): State and explain KCL and KVL with suitable example.
+BEEE,2022-Jun,DC Circuits,Superposition Theorem,1,7,0,0,1,1.0,Q1(b): Compute the power dissipated in 9 ohm resistor using superposition theorem.
+BEEE,2022-Jun,AC Circuits,AC Power and Power Factor,1,7,0,0,1,1.0,"Q2(a): Discuss the real power, reactive power, apparent power and power factor as regards to AC circuit."
+BEEE,2022-Jun,AC Circuits,Three Phase Star-Delta Systems,3,21,0,0,1,1.0,Q2(b): 3-phase 220V 50Hz load: find power if the same load is connected in star; phase and line quantities of both cases (pf 0.8 lagging). || Q3(a): Draw phasor diagram of a 3-phase star connected load and find relation between phase and line voltages and currents. || Q3(b): Delta load with parallel R (2 ohm) and capacitive (-j5 ohm) per phase on balanced 440V supply: find phase and line currents and phasor diagram.
+BEEE,2022-Jun,AC Circuits,AC Waveform Parameters,2,14,0,0,1,1.0,"Q6(a): Define with suitable diagram: RMS values, Form factor, Peak factor."
+BEEE,2022-Jun,Magnetic Circuits,Energy Density in Magnetic Circuits,1,7,0,0,1,1.0,Q4(a): Derive an expression for an energy density in magnetic circuits.
+BEEE,2022-Jun,Electrical Machines,Three Phase Induction Motor,1,7,0,0,1,1.0,Q4(b): Explain the principle of operation of 3-phase induction motor.
+BEEE,2022-Jun,Electrical Machines,Transformer Tests and Regulation,2,14,0,0,1,1.0,"Q5(a): What are the necessary tests to determine the efficiency, voltage regulation and temperature rise of winding and insulation of transformer? || Q8(a): Voltage Regulation"
+BEEE,2022-Jun,Electrical Machines,Transformer EMF and Turns Ratio,2,14,0,0,1,1.0,"Q5(b): A 1100/400V 50Hz single phase transformer has 100 turns on secondary. Calculate number of turns on its primary. || Q6(b): Transformer with 120 V primary, 12 V secondary and 900 primary turns: how many secondary turns are required?"
+BEEE,2022-Jun,Electrical Machines,DC Motor Characteristics and Control,1,7,0,0,1,1.0,Q7(a): Explain the torque-speed characteristic and speed control of separately excited DC motor.
+BEEE,2022-Jun,Electrical Machines,Losses in Electrical Machines,1,7,0,0,1,1.0,Q8(b): Types of losses occurring in electrical machines
+BEEE,2022-Jun,Basic Electronics,BJT Operation and Characteristics,1,7,0,0,1,1.0,Q7(b): Explain principle of operation and characteristics of BJT.
+BEEE,2022-Jun,Digital Electronics,Logic Gates,1,7,0,0,1,1.0,Q8(c): Logic Gates
+BEEE,2022-Jun,Digital Electronics,Adder Circuits,1,7,0,0,1,1.0,Q8(d): Half and full adder circuits
+BEEE,2022-Nov,DC Circuits,DC Network Analysis,1,7,0,0,1,1.0,"Q1(a): Find the voltage Vab in the network shown (current source, 10 ohm, 4 ohm, 6 ohm, 30 V)."
+BEEE,2022-Nov,DC Circuits,Thevenins Theorem,1,7,0,0,1,1.0,Q1(b): Find the current through 6 ohm resistor using Thevenin's theorem (circuit with dependent source 2Vx).
+BEEE,2022-Nov,AC Circuits,RLC Series Circuit,2,14,0,0,1,1.0,"Q2(a): Draw phasor diagrams of series R-L-C when XL > XC, XL < XC, XL = XC. || Q3(b): 220 V 100 Hz source supplies series RLC circuit with coil of 50 mH: find capacitor value at resonance frequency 100 Hz."
+BEEE,2022-Nov,AC Circuits,Three Phase Star-Delta Systems,2,14,1,1,2,2.0,Q2(b): A 3-phase balanced system supplies 110V to a delta connected load of phase impedance (3.54+j3.54) ohm. Determine line currents and draw phasor diagram. || Q3(a): Draw phasor diagram of a 3-phase delta connected load and find relation between phase and line voltages and currents.
+BEEE,2022-Nov,Magnetic Circuits,Ferromagnetic Magnetization Characteristics,1,7,0,0,1,1.0,Q4(a): Draw the typical normal magnetization curve of ferromagnetic material.
+BEEE,2022-Nov,Electrical Machines,DC Machine Applications,1,7,0,0,1,1.0,Q4(b): Explain in detail the Applications of DC Machines.
+BEEE,2022-Nov,Basic Electronics,BJT Operation and Characteristics,1,7,1,1,2,2.0,Q5(a): Draw and explain the output characteristic of a NPN transistor in CE configuration.
+BEEE,2022-Nov,Electrical Machines,Transformer EMF and Turns Ratio,1,7,1,1,2,2.0,"Q5(b): Single-phase 50 Hz transformer 6600/600 V, max flux 0.08 Wb: find number of turns in each winding."
+BEEE,2022-Nov,Electrical Machines,Losses in Electrical Machines,1,7,1,1,2,2.0,Q6(a): Enumerate the various losses in a transformer. How these losses can be minimized?
+BEEE,2022-Nov,Electrical Machines,Three Phase Induction Motor,1,7,1,1,2,2.0,Q6(b): Explain the construction and working principle of three-phase induction motor with suitable diagram.
+BEEE,2022-Nov,Electrical Machines,DC Generator Types and EMF,2,14,0,0,1,1.0,"Q7(a): What is the difference between a separately excited and a self-excited generator? || Q7(b): 8-pole DC machine, wave winding, 600 conductors, 0.08 Wb, 215 rpm: generated emf; speed needed for 500 V at 0.05 Wb."
+BEEE,2022-Nov,Digital Electronics,Flip-Flops,2,14,0,0,1,1.0,Q8(a): R-S flip-flop || Q8(b): J-K flip-flop
+BEEE,2022-Nov,Digital Electronics,De-Morgans Theorem,1,7,0,0,1,1.0,Q8(c): De-Morgan's theorem
+BEEE,2022-Nov,DC Circuits,Star-Delta Transformation,1,7,0,0,1,1.0,Q8(d): Star Delta transformation
+BEEE,2023-Jun,DC Circuits,Mesh Analysis,1,7,0,0,1,1.0,"Q1(a): Using the mesh analysis, find the Io in the circuit (with dependent source 10 io)."
+BEEE,2023-Jun,DC Circuits,Thevenins Theorem,1,7,1,1,2,2.0,"Q1(b): Find the current flowing through R1 using Thevenin's Theorem (E = 6V, I = 3 A)."
+BEEE,2023-Jun,DC Circuits,Dependent and Independent Sources,1,7,0,0,1,1.0,Q2(a): What do you understand by Source. Discuss different types of Dependent and Independent Voltage and current Sources with suitable sketch.
+BEEE,2023-Jun,AC Circuits,AC Waveform Parameters,1,7,0,1,2,2.0,"Q2(b): Define: Alternating Quantity, RMS Value, Average value, Form factor, Peak factor."
+BEEE,2023-Jun,AC Circuits,RLC Series Circuit,1,7,1,1,2,2.0,"Q3(a): Coil 10 ohm and 0.2 H in series with 100 microfarad across 230V 50Hz: active and reactive current components, voltage across coil, phasor diagram."
+BEEE,2023-Jun,AC Circuits,Three Phase Star-Delta Systems,1,7,1,1,3,2.5,"Q3(b): Balanced star load of 8+6j ohm on 3-phase 50Hz 440V: line current, power absorbed, reactive volt ampere."
+BEEE,2023-Jun,Electrical Machines,Transformer Construction and Principle,1,7,0,0,1,1.0,Q4(a): State the different types of transformers. Describe the construction and general principle of transformer.
+BEEE,2023-Jun,Magnetic Circuits,Self and Mutual Inductance,1,7,0,0,1,1.0,Q4(b): What do you understand by self inductance and mutual inductance. Derive the relation between them.
+BEEE,2023-Jun,Electrical Machines,Transformer OC and SC Tests,1,7,0,0,1,1.0,"Q5(a): OC and SC test on single phase transformer (V0=200V, I0=0.7A, W0=20W; Vs=10V, Is=10A, Ws=40W): equivalent circuit parameters referred to primary."
+BEEE,2023-Jun,Electrical Machines,Three Phase Induction Motor,2,14,1,1,3,2.5,"Q5(b): Explain the construction and working principle of three phase induction motor with suitable diagram. || Q6(a): 3-phase 6 pole 50 Hz induction motor, slip 1% no load and 3% full load: synchronous speed, no load speed, full load speed, rotor current frequency."
+BEEE,2023-Jun,Electrical Machines,Losses in Electrical Machines,1,7,1,1,3,2.5,Q6(b): Discuss types of losses occurring in electrical machine.
+BEEE,2023-Jun,Basic Electronics,PN Junction Diode,1,7,0,0,1,1.0,Q7(a): Draw and explain the V-I characteristics of a PN junction.
+BEEE,2023-Jun,Basic Electronics,BJT Operation and Characteristics,1,7,1,1,3,2.5,Q7(b): Draw the circuit and explain the characteristics of CB configuration.
+BEEE,2023-Jun,Digital Electronics,Flip-Flops,1,7,1,1,2,2.0,Q8(a): RS Flip Flop
+BEEE,2023-Jun,DC Circuits,Star-Delta Transformation,1,7,1,1,2,2.0,Q8(b): Star Delta Transformation
+BEEE,2023-Jun,Digital Electronics,De-Morgans Theorem,1,7,1,1,2,2.0,Q8(c): De Morgan's Theorem
+BEEE,2023-Jun,Electrical Machines,Torque-Slip Characteristics,1,7,0,0,1,1.0,Q8(d): Torque-Slip Characteristics
+BEEE,2023-Dec,DC Circuits,Mesh Analysis,1,7,1,1,2,2.0,Q1(a): Use mesh analysis to determine the three mesh currents in the circuit of the figure.
+BEEE,2023-Dec,DC Circuits,Superposition Theorem,1,7,0,0,2,1.0,"Q1(b): Using super position, find the V0 in the circuit shown."
+BEEE,2023-Dec,DC Circuits,Star-Delta Transformation,1,7,1,1,3,2.5,Q2(a): Discuss the Star Delta transformation using suitable example.
+BEEE,2023-Dec,AC Circuits,AC Waveform Parameters,1,7,1,1,3,2.0,"Q2(b): Explain terms pertaining to an A.C. wave: time period, RMS value, average value, form factor."
+BEEE,2023-Dec,AC Circuits,RLC Series Circuit,2,14,1,1,3,2.5,"Q3(a): Choke coil 10 ohm and 0.05 H in series with 100 microfarad condenser on 200V 50Hz: impedance, current, power factor, real power. || Q3(b): Derive an expression of impedance, current, power factor, power in watts in RLC series circuit."
+BEEE,2023-Dec,AC Circuits,AC Power and Power Factor,1,7,0,0,2,1.0,"Q4(a): Discuss active, reactive and apparent power in series RLC circuits."
+BEEE,2023-Dec,Magnetic Circuits,Ferromagnetic Magnetization Characteristics,1,7,0,1,2,2.0,Q4(b): Discuss magnetization characteristics of ferromagnetic material.
+BEEE,2023-Dec,Magnetic Circuits,Laws of Electromagnetic Induction,1,7,0,0,1,1.0,Q5(a): Discuss the laws of Electromagnetic induction.
+BEEE,2023-Dec,Electrical Machines,Transformer OC and SC Tests,2,14,1,1,2,2.0,"Q5(b): OC and SC test on single phase transformer (V0=200V, I0=0.7A, W0=20W; Vs=10V, Is=10A, Ws=40W): equivalent circuit parameters referred to primary. || Q8(c): Open circuit and short circuit test"
+BEEE,2023-Dec,Electrical Machines,Torque-Slip Characteristics,1,7,1,1,2,2.0,Q6(a): Draw and explain the complete Torque-slip characteristics of 3 phase induction motor.
+BEEE,2023-Dec,Electrical Machines,Three Phase Induction Motor,1,7,1,1,4,2.5,"Q6(b): 3-phase induction motor core loss 100W equals mechanical loss, stator copper loss 150W, shaft power 2000W, slip 4%: find efficiency."
+BEEE,2023-Dec,Digital Electronics,Adder Circuits,1,7,0,0,2,1.0,Q7(a): What do you understand by Adder circuit? Draw and explain the working principle of full adder circuit.
+BEEE,2023-Dec,Basic Electronics,BJT Biasing and Operating Point,1,7,0,0,1,1.0,"Q7(b): Fixed bias circuit using n-p-n transistor: find operating point if VCC=24V, RB=220k, RC=4.7k."
+BEEE,2023-Dec,Digital Electronics,Flip-Flops,1,7,1,1,3,2.5,Q8(a): J-K Flip Flop
+BEEE,2023-Dec,DC Circuits,Dependent and Independent Sources,1,7,1,1,2,2.0,Q8(b): Dependent and Independent Sources
+BEEE,2023-Dec,Digital Electronics,De-Morgans Theorem,1,7,1,1,3,2.5,Q8(d): De-Morgan's Theorem
+BEEE,2024-Jun,DC Circuits,Dependent and Independent Sources,1,7,1,1,3,2.5,Q1(a): Discuss ideal voltage source and ideal current source with neat diagram. How ideal voltage source can be converted into ideal current source.
+BEEE,2024-Jun,DC Circuits,Superposition Theorem,1,7,1,1,3,2.0,Q1(b): State and explain the superposition theorem with suitable example.
+BEEE,2024-Jun,DC Circuits,Mesh Analysis,1,7,1,1,3,2.5,"Q2(a): Using the mesh analysis, find the current through 5 ohm resistor in the network shown."
+BEEE,2024-Jun,AC Circuits,AC Waveform Parameters,1,7,1,1,4,2.5,"Q2(b): Define: average and RMS value of AC voltage, power factor, active, reactive and apparent power, three phase balanced supply."
+BEEE,2024-Jun,AC Circuits,Three Phase Star-Delta Systems,2,14,0,1,4,2.0,Q3(a): Draw phasor diagram of a 3-phase delta connected load and find relation between phase and line voltages and currents. || Q8(d): Power in balanced and Unbalanced Three Phase System
+BEEE,2024-Jun,AC Circuits,RLC Series Circuit,1,7,1,1,4,2.5,"Q3(b): 220 V 50 Hz supply to series RLC (50 ohm, 0.2 H, 100 microfarad): impedance, current and voltage across R, L, C."
+BEEE,2024-Jun,Magnetic Circuits,Ferromagnetic Magnetization Characteristics,1,7,1,1,3,2.0,Q4(a): Discuss magnetization characteristics of ferromagnetic material.
+BEEE,2024-Jun,Electrical Machines,Transformer Phasor Diagram,1,7,0,0,1,1.0,Q4(b): Draw the complete phasor diagram of a single phase transformer for an inductive load and write the notations used.
+BEEE,2024-Jun,Magnetic Circuits,Self and Mutual Inductance,1,7,0,1,2,2.0,Q5(a): What do you understand by self inductance and mutual inductance. Derive the relation between them.
+BEEE,2024-Jun,Electrical Machines,DC Machine Construction,1,7,0,0,1,1.0,Q5(b): Explain the construction and working principle of a DC machine with neat diagram.
+BEEE,2024-Jun,Electrical Machines,Torque-Slip Characteristics,1,7,1,1,3,2.5,Q6(a): Discuss the Torque-slip characteristics of 3-Phase Induction Motor.
+BEEE,2024-Jun,Electrical Machines,Three Phase Induction Motor,1,7,1,1,5,2.5,Q6(b): 6 pole alternator at 1200 rpm supplies 3-phase induction motor wound for 4 poles; rotor emf makes 3 alternations per second: find actual rotor speed.
+BEEE,2024-Jun,Basic Electronics,Semiconductor Fundamentals,1,7,0,0,1,1.0,Q7(a): What do you understand by semiconductor. Explain the different types of semiconductors in details.
+BEEE,2024-Jun,Digital Electronics,Adder Circuits,1,7,1,1,3,2.0,Q7(b): What is the need of full adder circuit? Design a Full adder circuit with truth table and logic diagram.
+BEEE,2024-Jun,DC Circuits,Star-Delta Transformation,1,7,1,1,4,2.5,Q8(a): Star Delta Transformation
+BEEE,2024-Jun,Digital Electronics,Flip-Flops,1,7,1,1,4,2.5,Q8(b): J-K Flip-Flop
+BEEE,2024-Jun,Magnetic Circuits,Laws of Electromagnetic Induction,1,7,1,1,2,2.0,Q8(c): Laws of Electromagnetic Induction
+BEEE,2024-Dec,DC Circuits,Dependent and Independent Sources,1,7,1,1,4,2.5,Q1(a): What do you understand by dependent and Independent sources? Explain with neat sketches. How can a voltage source be converted into a current source?
+BEEE,2024-Dec,DC Circuits,Nodal Analysis,1,7,0,0,1,1.0,"Q1(b): Using Nodal Analysis, find the current through the 10 ohm resistor in the figure."
+BEEE,2024-Dec,DC Circuits,Superposition Theorem,1,7,1,1,4,2.5,Q2(a): Find the value of current in branch AB by using Super position Theorem.
+BEEE,2024-Dec,AC Circuits,AC Waveform Parameters,1,7,1,1,5,2.5,"Q2(b): Define average value, RMS value, form factor and peak factor of an AC quantity. How are they calculated for a sinusoidal waveform?"
+BEEE,2024-Dec,AC Circuits,RLC Series Circuit,1,7,1,1,5,2.5,"Q3(a): Coil of resistance 100 and 0.1 H in series with 150 pF across 200V 50Hz: reactances, impedance, current, power factor, voltage across coil and capacitor."
+BEEE,2024-Dec,AC Circuits,Three Phase Star-Delta Systems,2,14,1,1,5,2.0,Q3(b): A 3-phase balanced system supplies 110V to a delta connected load of phase impedance (3.54+j3.54) ohm. Determine line current and draw phasor diagram. || Q8(d): Power in balanced and Unbalanced Three Phase System
+BEEE,2024-Dec,Magnetic Circuits,Self and Mutual Inductance,1,7,1,1,3,2.0,Q4(a): What do you understand by self inductance and mutual inductance. Derive the relation between them.
+BEEE,2024-Dec,Magnetic Circuits,Laws of Electromagnetic Induction,1,7,1,1,3,2.5,Q4(b): Discuss the laws of electromagnetic Induction.
+BEEE,2024-Dec,Electrical Machines,Transformer OC and SC Tests,1,7,0,1,3,2.0,"Q5(a): OC and SC test on single phase transformer (V0=200V, I0=0.7A, W0=20W; Vs=10V, Is=10A, Ws=40W): equivalent circuit parameters referred to primary."
+BEEE,2024-Dec,Electrical Machines,Three Phase Induction Motor,2,14,1,1,6,2.5,"Q5(b): Discuss construction and working principle of three phase induction motor. Draw its torque slip characteristic. Why can it not run at synchronous speed? || Q6(b): 3-phase 440 V 50 hp 50 Hz induction motor at 1440 rpm: poles, synchronous speed, slip, slip rpm, rotor speed w.r.t. rotor/stator/stator mmf, rotor emf."
+BEEE,2024-Dec,Electrical Machines,DC Machine Construction,1,7,1,1,2,2.0,Q6(a): Describe D.C. machine with suitable sketches showing main parts and construction details.
+BEEE,2024-Dec,Digital Electronics,Number System Conversions,1,7,0,0,1,1.0,"Q7(a): Solve for x: (257)8=(x)2, (21.625)10=(x)2... number system conversions."
+BEEE,2024-Dec,Basic Electronics,BJT Operation and Characteristics,1,7,0,0,4,1.0,"Q7(b): With the help of input and output characteristics, explain the operation of BJT in Common emitter configuration."
+BEEE,2024-Dec,DC Circuits,Star-Delta Transformation,1,7,1,1,5,2.5,Q8(a): Star Delta Transformation
+BEEE,2024-Dec,Digital Electronics,Flip-Flops,1,7,1,1,5,2.5,Q8(b): J-K Flip-Flop
+BEEE,2024-Dec,Magnetic Circuits,Ferromagnetic Magnetization Characteristics,1,7,1,1,4,2.5,Q8(c): Magnetization Characteristics of Ferromagnetic Material
+BEEE,2025-Jun,DC Circuits,KCL and KVL,1,7,0,0,2,1.0,Q1(a): State and explain Kirchhoff's current and voltage law.
+BEEE,2025-Jun,DC Circuits,DC Network Analysis,1,7,0,0,2,1.0,Q1(b): For the circuit shown in Fig (i) find the current in 2 ohm resistor.
+BEEE,2025-Jun,DC Circuits,Superposition Theorem,1,7,1,1,5,2.5,Q2(a): State and explain Superposition theorem.
+BEEE,2025-Jun,DC Circuits,Mesh Analysis,1,7,0,1,4,2.0,Q2(b): Find the current through 5-ohm resistance in Fig (ii) using mesh current analysis.
+BEEE,2025-Jun,AC Circuits,AC Waveform Parameters,1,7,1,1,6,2.5,"Q3(a): Define with respect to alternating quantity: RMS value, Peak value, Average value, Instantaneous value."
+BEEE,2025-Jun,AC Circuits,RLC Series Circuit,2,14,1,1,6,2.5,"Q3(b): 4 ohm resistor with 10 mH inductor across 100V 50Hz: input current, voltages, power factor, actual power. || Q4(b): Explain the role of resistance, capacitance and inductance in an electric circuit."
+BEEE,2025-Jun,Magnetic Circuits,Laws of Electromagnetic Induction,1,7,1,1,4,2.5,Q4(a): Explain Faraday's laws of electromagnetic induction.
+BEEE,2025-Jun,Electrical Machines,Transformer Construction and Principle,1,7,0,0,2,1.0,Q5(a): Explain the working principle of a single-phase transformer.
+BEEE,2025-Jun,Electrical Machines,Transformer Efficiency and Losses,1,7,0,0,1,1.0,"Q5(b): 25 kVA 2000/200 transformer, iron loss 350W, copper loss 400W: efficiency at full load."
+BEEE,2025-Jun,Electrical Machines,DC Machine Construction,1,7,1,1,3,2.5,Q6(a): Explain with schematic diagram different parts of D.C. machines.
+BEEE,2025-Jun,Electrical Machines,Three Phase Induction Motor,1,7,1,1,7,2.5,Q6(b): Explain the principle of three phase induction motor.
+BEEE,2025-Jun,Basic Electronics,PN Junction Diode,1,7,0,0,2,1.0,Q7(a): Draw and explain the V-I characteristic of diode.
+BEEE,2025-Jun,Basic Electronics,BJT Operation and Characteristics,1,7,1,1,5,2.0,Q7(b): Explain the working principle of common base transistor.
+BEEE,2025-Jun,Digital Electronics,Logic Gates,1,7,0,0,2,1.0,Q8(a): Logic gates
+BEEE,2025-Jun,Digital Electronics,Flip-Flops,1,7,1,1,6,2.5,Q8(b): R-S flip flop
+BEEE,2025-Jun,Magnetic Circuits,Electric vs Magnetic Circuits,1,7,0,0,1,1.0,Q8(c): Compare electric and magnetic circuit
+BEEE,2025-Jun,Magnetic Circuits,Ferromagnetic Magnetization Characteristics,1,7,1,1,5,2.5,Q8(d): B-H curve
+BEEE,2025-Dec,DC Circuits,Thevenins Theorem,1,7,0,0,3,1.0,Q1(a): State the steps to solve Thevenin's Theorem. An electric iron rated 1000W 240V: find current drawn and resistance of heating element.
+BEEE,2025-Dec,DC Circuits,Superposition Theorem,1,7,1,1,6,2.5,Q1(b): Find the current through 3 ohm resistor using superposition theorem in given figure.
+BEEE,2025-Dec,AC Circuits,Three Phase Star-Delta Systems,2,14,0,1,6,2.0,"Q2(a): Explain Star and Delta connected three phase balanced circuits. || Q6(b): Three balanced impedances in delta across 3-phase 400V 50Hz, line current 20A at lagging pf 0.3: find impedance in each phase."
+BEEE,2025-Dec,AC Circuits,RLC Series Circuit,1,7,1,1,7,2.5,"Q2(b): Series RLC (12 ohm, 0.15 H, 100 microfarad) across 100V 50Hz: impedance, current, power factor, voltage phasor diagram."
+BEEE,2025-Dec,Magnetic Circuits,Self and Mutual Inductance,1,7,0,1,4,2.0,Q3(a): Derive expression for coefficient of self-inductance for a solenoid and mutual inductance for closely wound solenoids.
+BEEE,2025-Dec,Magnetic Circuits,Ferromagnetic Magnetization Characteristics,1,7,1,1,6,2.5,Q3(b): Discuss some of the magnetization characteristics of ferromagnetic materials.
+BEEE,2025-Dec,Electrical Machines,DC Machine Construction,1,7,1,1,4,2.5,Q4(a): With a neat circuit diagram explain the construction and principle of operation of DC Motor.
+BEEE,2025-Dec,Electrical Machines,Three Phase Induction Motor,1,7,1,1,8,2.5,"Q4(b): 3-phase 50 Hz 2-pole induction motor full speed 2860 rpm: synchronous speed, slip, rotor emf frequency."
+BEEE,2025-Dec,Basic Electronics,BJT Alpha Beta and Current Relations,1,7,0,0,1,1.0,"Q5(a): Define alpha and beta for BJT and derive relationship. For alpha=0.98, ICBO=5 microamp, IB=100 microamp find IC and IE."
+BEEE,2025-Dec,Digital Electronics,Flip-Flops,1,7,1,1,7,2.5,Q5(b): Draw the circuit of an S-R flip flop using NAND gates. Explain it.
+BEEE,2025-Dec,DC Circuits,Equivalent Resistance,1,7,0,0,1,1.0,Q6(a): Determine the equivalent resistance between terminals A and B in the given figure.
+BEEE,2025-Dec,Digital Electronics,De-Morgans Theorem,1,7,0,0,4,1.0,Q7(a): State and Prove Demorgan's theorem.
+BEEE,2025-Dec,Electrical Machines,Transformer OC and SC Tests,1,7,0,1,4,2.0,Q7(b): Explain open circuit and short circuit test.
+BEEE,2025-Dec,DC Circuits,Dependent and Independent Sources,1,7,0,1,5,2.0,Q8(a): Voltage and current sources
+BEEE,2025-Dec,Electrical Machines,DC Machine Applications,1,7,0,0,2,1.0,Q8(b): Applications of DC machine
+BEEE,2025-Dec,Digital Electronics,Adder Circuits,1,7,0,0,4,1.0,Q8(c): Half and Full adder circuits
+BEEE,2026-Jun,DC Circuits,Dependent and Independent Sources,1,7,1,1,6,2.0,Q1(a): Explain independent and dependent voltage and current sources with neat circuit symbols. Discuss types of dependent sources and their applications.
+BEEE,2026-Jun,DC Circuits,Superposition Theorem,1,7,1,1,7,2.5,Q1(b): Use superposition theorem to find Io in the circuit shown in Figure.
+BEEE,2026-Jun,DC Circuits,Equivalent Resistance,1,7,1,1,2,2.0,"Q2(a): For the circuit shown in Figure, determine the equivalent resistance between A and B."
+BEEE,2026-Jun,AC Circuits,AC Power and Power Factor,1,7,0,0,3,1.0,"Q2(b): Explain active, reactive and apparent power. Draw the power triangle and derive the expression for power factor."
+BEEE,2026-Jun,AC Circuits,RLC Series Circuit,1,7,1,1,8,2.5,"Q3(a): Analyze a series R-L circuit. Draw the phasor diagram and derive expressions for impedance, current, power factor and power."
+BEEE,2026-Jun,AC Circuits,Three Phase Star-Delta Systems,1,7,1,1,7,2.0,Q3(b): Discuss the measurement of power in balanced and unbalanced three-phase circuits.
+BEEE,2026-Jun,Electrical Machines,Transformer Construction and Principle,1,7,0,1,3,2.0,Q4(a): Explain construction and working principle of a single-phase transformer with neat diagram. Derive the EMF equation.
+BEEE,2026-Jun,Magnetic Circuits,AC Excitation and Core Losses,1,7,0,0,1,1.0,Q4(b): Explain the behaviour of a magnetic circuit under AC excitation. Discuss magnetizing current and core losses.
+BEEE,2026-Jun,Magnetic Circuits,Laws of Electromagnetic Induction,1,7,0,1,5,2.0,Q5(a): State and explain Faraday's Laws of Electromagnetic Induction. Discuss the factors affecting the induced EMF.
+BEEE,2026-Jun,Electrical Machines,Three Phase Induction Motor,1,7,1,1,9,2.5,Q5(b): Explain the construction and working principle of a three-phase induction motor. Discuss the concept of slip.
+BEEE,2026-Jun,Electrical Machines,Losses in Electrical Machines,1,7,0,0,4,1.0,Q6(a): Explain the different types of losses occurring in electrical machines. Discuss methods to reduce these losses.
+BEEE,2026-Jun,Digital Electronics,Adder Circuits,1,7,1,1,5,2.0,"Q6(b): Explain the working principle of a Full Adder with logic circuit, truth table and Boolean expressions."
+BEEE,2026-Jun,Digital Electronics,Flip-Flops,1,7,1,1,8,2.5,"Q7(a): Explain working principle of a J-K Flip-Flop with logic diagram, truth table, characteristic equation; how it eliminates the invalid state of the R-S flip-flop."
+BEEE,2026-Jun,Basic Electronics,BJT Operation and Characteristics,1,7,0,1,6,2.0,"Q7(b): Explain the construction, working principle and operation of a Bipolar Junction Transistor (BJT) with neat diagrams."
+BEEE,2026-Jun,DC Circuits,Thevenins Theorem,1,7,1,1,4,2.0,Q8(a): Thevenin's theorem
+BEEE,2026-Jun,Electrical Machines,Transformer OC and SC Tests,1,7,1,1,5,2.0,Q8(b): Open circuit and short circuit test
+BEEE,2026-Jun,Digital Electronics,De-Morgans Theorem,1,7,1,1,5,2.0,Q8(c): De-morgan's theorem
+BEEE,2026-Jun,Basic Electronics,PN Junction Diode,1,7,0,1,3,2.0,Q8(d): PN Diode and its V-I characteristics

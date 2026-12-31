@@ -1,0 +1,154 @@
+Subject,Year,Topic,Subtopic,Question_Count,Marks,Appeared_Last_Year,Appeared_Last_2_Years,Frequency,Recency_Weight
+Physics,2022,Quantum Mechanics,Heisenberg Uncertainty Principle,1,7,0,0,1,1.0
+Physics,2022,Quantum Mechanics,Group and Phase Velocity,1,7,0,0,1,1.0
+Physics,2022,Quantum Mechanics,Schrodinger Wave Equation,1,7,0,0,1,1.0
+Physics,2022,Quantum Mechanics,Physical Significance of Wave Function,1,7,0,0,1,1.0
+Physics,2022,Wave Optics,Newtons Rings,1,7,0,0,1,1.0
+Physics,2022,Wave Optics,Mach-Zehnder Interferometer,1,7,0,0,1,1.0
+Physics,2022,Wave Optics,Diffraction Grating,1,7,0,0,1,1.0
+Physics,2022,Wave Optics,Youngs Double Slit Experiment,1,7,0,0,1,1.0
+Physics,2022,Solid State Physics,PN Junction Diode,1,7,0,0,1,1.0
+Physics,2022,Solid State Physics,Solar Cell,1,7,0,0,1,1.0
+Physics,2022,Solid State Physics,Hall Effect,1,7,0,0,1,1.0
+Physics,2022,Solid State Physics,Blochs Theorem,1,7,0,0,1,1.0
+Physics,2022,Lasers and Fiber Optics,Einstein Coefficients,1,7,0,0,1,1.0
+Physics,2022,Lasers and Fiber Optics,He-Ne Laser,1,7,0,0,1,1.0
+Physics,2022,Lasers and Fiber Optics,Optical Fiber NA and Acceptance Angle,1,7,0,0,1,1.0
+Physics,2022,Lasers and Fiber Optics,Properties of Laser,1,7,0,0,1,1.0
+Physics,2022,Electromagnetism,Gauss and Stokes Theorem,1,7,0,0,1,1.0
+Physics,2022,Electromagnetism,Maxwells Equations,1,7,0,0,1,1.0
+Physics,2025,Quantum Mechanics,Schrodinger Wave Equation,1,7,1,1,2,2.0
+Physics,2025,Quantum Mechanics,Physical Significance of Wave Function,1,7,1,1,2,2.0
+Physics,2025,Wave Optics,Mach-Zehnder Interferometer,1,7,1,1,2,2.0
+Physics,2025,Wave Optics,Superposition and Interference,1,7,0,0,1,1.0
+Physics,2025,Wave Optics,Rayleigh Criterion,1,7,0,0,1,1.0
+Physics,2025,Wave Optics,Michelson Interferometer,1,7,0,0,1,1.0
+Physics,2025,Lasers and Fiber Optics,Optical Fiber NA and Acceptance Angle,1,7,1,1,2,2.0
+Physics,2025,Lasers and Fiber Optics,Ruby Laser,1,7,0,0,1,1.0
+Physics,2025,Lasers and Fiber Optics,Einstein Coefficients,1,7,1,1,2,2.0
+Physics,2025,Lasers and Fiber Optics,CO2 Laser,1,7,0,0,1,1.0
+Physics,2025,Electromagnetism,Maxwells Equations,1,7,1,1,2,2.0
+Physics,2025,Electromagnetism,Dielectric Polarization,1,7,0,0,1,1.0
+Physics,2025,Electromagnetism,Continuity Equation,1,7,0,0,1,1.0
+Physics,2025,Solid State Physics,Zener Diode,1,7,0,0,1,1.0
+Physics,2025,Solid State Physics,Solar Cell,1,5,1,1,2,2.0
+Physics,2025,Solid State Physics,Hall Effect,1,4,1,1,2,2.0
+Physics,2025,Solid State Physics,Blochs Theorem,1,5,1,1,2,2.0
+Physics,2026,Quantum Mechanics,Particle in a 1D Box,1,7,0,0,1,1.0
+Physics,2026,Quantum Mechanics,Schrodinger Wave Equation,1,7,1,1,3,2.5
+Physics,2026,Quantum Mechanics,Group and Phase Velocity,1,7,0,1,2,2.0
+Physics,2026,Wave Optics,Superposition and Interference,1,7,1,1,2,2.0
+Physics,2026,Wave Optics,Michelson Interferometer,1,7,1,1,2,2.0
+Physics,2026,Wave Optics,Youngs Double Slit Experiment,1,7,0,1,2,2.0
+Physics,2026,Wave Optics,Diffraction Grating,1,7,0,1,2,2.0
+Physics,2026,Solid State Physics,Blochs Theorem,1,7,1,1,3,2.5
+Physics,2026,Solid State Physics,Solar Cell,1,7,1,1,3,2.5
+Physics,2026,Solid State Physics,Fermi Energy and Level,1,7,0,0,1,1.0
+Physics,2026,Solid State Physics,Kronig-Penney Model,1,7,0,0,1,1.0
+Physics,2026,Lasers and Fiber Optics,CO2 Laser,1,7,1,1,2,2.0
+Physics,2026,Lasers and Fiber Optics,Properties of Laser,1,7,0,1,2,2.0
+Physics,2026,Lasers and Fiber Optics,Optical Fiber NA and Acceptance Angle,1,7,1,1,3,2.5
+Physics,2026,Lasers and Fiber Optics,V-Number,1,7,0,0,1,1.0
+Physics,2026,Electromagnetism,Gauss and Stokes Theorem,1,7,0,1,2,2.0
+Physics,2026,Electromagnetism,Electric Field and Potential,1,7,0,0,1,1.0
+Physics,2026,Electromagnetism,Continuity Equation,1,7,1,1,2,2.0
+English,2022,Grammar and Vocabulary,Directed Grammar Transformations,1,14,0,0,1,1.0
+English,2022,Communication Fundamentals,Significance of Communication,2,14,0,0,1,1.0
+English,2022,Communication Fundamentals,Verbal and Non-Verbal Communication,1,7,0,0,1,1.0
+English,2022,Communication Fundamentals,Seven Cs of Communication,1,7,0,0,1,1.0
+English,2022,Communication Fundamentals,Barriers to Communication,1,7,0,0,1,1.0
+English,2022,Technical Writing,Report Writing,2,14,0,0,1,1.0
+English,2022,Technical Writing,Precis Writing,1,7,0,0,1,1.0
+English,2022,Technical Writing,Essay Writing,1,7,0,0,1,1.0
+English,2022,Reading Skills,Reading Comprehension Techniques,1,7,0,0,1,1.0
+English,2022,Business Correspondence,Email Writing,1,7,0,0,1,1.0
+English,2022,Business Correspondence,Business Letters and Modes,2,14,0,0,1,1.0
+English,2022,Business Correspondence,Job Application and Resume,1,7,0,0,1,1.0
+English,2026,Grammar and Vocabulary,Sentence Types,1,7,0,0,1,1.0
+English,2026,Grammar and Vocabulary,Subject-Verb Agreement,1,7,0,0,1,1.0
+English,2026,Grammar and Vocabulary,Synonyms and Antonyms,1,7,0,0,1,1.0
+English,2026,Reading Skills,Reading Comprehension Passage,1,7,0,0,1,1.0
+English,2026,Communication Fundamentals,Seven Cs of Communication,1,7,1,1,2,2.0
+English,2026,Communication Fundamentals,Written Communication,1,7,0,0,1,1.0
+English,2026,Technical Writing,Precis Writing,1,7,1,1,2,2.0
+English,2026,Technical Writing,Stages of Writing,1,7,0,0,1,1.0
+English,2026,Business Correspondence,Tenders,1,7,0,0,1,1.0
+BEEE,2022-Jun,DC Circuits,KCL and KVL,1,7,0,0,1,1.0
+BEEE,2022-Jun,DC Circuits,Superposition Theorem,1,7,0,0,1,1.0
+BEEE,2022-Jun,AC Circuits,AC Power and Power Factor,1,7,0,0,1,1.0
+BEEE,2022-Jun,AC Circuits,Three Phase Star-Delta Systems,3,21,0,0,1,1.0
+BEEE,2022-Jun,AC Circuits,AC Waveform Parameters,1,7,0,0,1,1.0
+BEEE,2022-Jun,Magnetic Circuits,Energy Density in Magnetic Circuits,1,7,0,0,1,1.0
+BEEE,2022-Jun,Electrical Machines,Three Phase Induction Motor,1,7,0,0,1,1.0
+BEEE,2022-Jun,Electrical Machines,Transformer Tests and Regulation,2,14,0,0,1,1.0
+BEEE,2022-Jun,Electrical Machines,Transformer Turns Ratio Numericals,2,14,0,0,1,1.0
+BEEE,2022-Jun,Electrical Machines,DC Motor Characteristics and Control,1,7,0,0,1,1.0
+BEEE,2022-Jun,Electrical Machines,Losses in Electrical Machines,1,7,0,0,1,1.0
+BEEE,2022-Jun,Basic Electronics,BJT Operation and Characteristics,1,7,0,0,1,1.0
+BEEE,2022-Jun,Digital Electronics,Logic Gates,1,7,0,0,1,1.0
+BEEE,2022-Jun,Digital Electronics,Adder Circuits,1,7,0,0,1,1.0
+BEEE,2023-Jun,DC Circuits,Mesh Analysis,1,7,0,0,1,1.0
+BEEE,2023-Jun,DC Circuits,Thevenins Theorem,1,7,0,0,1,1.0
+BEEE,2023-Jun,DC Circuits,Dependent and Independent Sources,1,7,0,0,1,1.0
+BEEE,2023-Jun,DC Circuits,Star-Delta Transformation,1,7,0,0,1,1.0
+BEEE,2023-Jun,AC Circuits,AC Waveform Parameters,1,7,1,1,2,2.0
+BEEE,2023-Jun,AC Circuits,RLC Series Circuit,1,7,0,0,1,1.0
+BEEE,2023-Jun,AC Circuits,Three Phase Star-Delta Systems,1,7,1,1,2,2.0
+BEEE,2023-Jun,Magnetic Circuits,Self and Mutual Inductance,1,7,0,0,1,1.0
+BEEE,2023-Jun,Electrical Machines,Transformer Construction and Principle,1,7,0,0,1,1.0
+BEEE,2023-Jun,Electrical Machines,Transformer OC and SC Tests,1,7,1,1,2,2.0
+BEEE,2023-Jun,Electrical Machines,Three Phase Induction Motor,2,14,1,1,2,2.0
+BEEE,2023-Jun,Electrical Machines,Torque-Slip Characteristics,1,7,0,0,1,1.0
+BEEE,2023-Jun,Electrical Machines,Losses in Electrical Machines,1,7,1,1,2,2.0
+BEEE,2023-Jun,Basic Electronics,PN Junction Diode,1,7,0,0,1,1.0
+BEEE,2023-Jun,Basic Electronics,BJT Operation and Characteristics,1,7,1,1,2,2.0
+BEEE,2023-Jun,Digital Electronics,Flip-Flops,1,7,0,0,1,1.0
+BEEE,2023-Jun,Digital Electronics,De-Morgans Theorem,1,7,0,0,1,1.0
+BEEE,2023-Dec,DC Circuits,Mesh Analysis,1,7,1,1,2,2.0
+BEEE,2023-Dec,DC Circuits,Superposition Theorem,1,7,0,1,2,2.0
+BEEE,2023-Dec,DC Circuits,Star-Delta Transformation,1,7,1,1,2,2.0
+BEEE,2023-Dec,DC Circuits,Dependent and Independent Sources,1,7,1,1,2,2.0
+BEEE,2023-Dec,AC Circuits,AC Waveform Parameters,1,7,1,1,3,2.5
+BEEE,2023-Dec,AC Circuits,RLC Series Circuit,2,14,1,1,2,2.0
+BEEE,2023-Dec,AC Circuits,AC Power and Power Factor,1,7,0,1,2,2.0
+BEEE,2023-Dec,Magnetic Circuits,Ferromagnetic Magnetization Characteristics,1,7,0,0,1,1.0
+BEEE,2023-Dec,Magnetic Circuits,Laws of Electromagnetic Induction,1,7,0,0,1,1.0
+BEEE,2023-Dec,Electrical Machines,Transformer OC and SC Tests,2,14,1,1,3,2.5
+BEEE,2023-Dec,Electrical Machines,Torque-Slip Characteristics,1,7,1,1,2,2.0
+BEEE,2023-Dec,Electrical Machines,Three Phase Induction Motor,1,7,1,1,3,2.5
+BEEE,2023-Dec,Digital Electronics,Adder Circuits,1,7,0,1,2,2.0
+BEEE,2023-Dec,Digital Electronics,Flip-Flops,1,7,1,1,2,2.0
+BEEE,2023-Dec,Digital Electronics,De-Morgans Theorem,1,7,1,1,2,2.0
+BEEE,2023-Dec,Basic Electronics,BJT Biasing and Operating Point,1,7,0,0,1,1.0
+BEEE,2024-Dec,DC Circuits,Dependent and Independent Sources,1,7,1,1,3,2.5
+BEEE,2024-Dec,DC Circuits,Nodal Analysis,1,7,0,0,1,1.0
+BEEE,2024-Dec,DC Circuits,Superposition Theorem,1,7,1,1,3,2.5
+BEEE,2024-Dec,DC Circuits,Star-Delta Transformation,1,7,1,1,3,2.5
+BEEE,2024-Dec,AC Circuits,AC Waveform Parameters,1,7,1,1,4,2.5
+BEEE,2024-Dec,AC Circuits,RLC Series Circuit,1,7,1,1,3,2.5
+BEEE,2024-Dec,AC Circuits,Three Phase Star-Delta Systems,2,14,0,1,3,2.0
+BEEE,2024-Dec,Magnetic Circuits,Self and Mutual Inductance,1,7,0,1,2,2.0
+BEEE,2024-Dec,Magnetic Circuits,Laws of Electromagnetic Induction,1,7,1,1,2,2.0
+BEEE,2024-Dec,Magnetic Circuits,Ferromagnetic Magnetization Characteristics,1,7,1,1,2,2.0
+BEEE,2024-Dec,Electrical Machines,Transformer OC and SC Tests,1,7,1,1,4,2.5
+BEEE,2024-Dec,Electrical Machines,Three Phase Induction Motor,2,14,1,1,4,2.5
+BEEE,2024-Dec,Electrical Machines,Torque-Slip Characteristics,1,7,1,1,3,2.5
+BEEE,2024-Dec,Electrical Machines,DC Machine Construction,1,7,0,0,1,1.0
+BEEE,2024-Dec,Digital Electronics,Number System Conversions,1,7,0,0,1,1.0
+BEEE,2024-Dec,Digital Electronics,Flip-Flops,1,7,1,1,3,2.5
+BEEE,2024-Dec,Basic Electronics,BJT Operation and Characteristics,1,7,0,1,3,2.0
+BEEE,2025-Dec,DC Circuits,Thevenins Theorem,1,7,0,0,2,1.0
+BEEE,2025-Dec,DC Circuits,Superposition Theorem,1,7,1,1,4,2.5
+BEEE,2025-Dec,DC Circuits,Equivalent Resistance,1,7,0,0,1,1.0
+BEEE,2025-Dec,DC Circuits,Dependent and Independent Sources,1,7,1,1,4,2.5
+BEEE,2025-Dec,AC Circuits,Three Phase Star-Delta Systems,2,14,1,1,4,2.5
+BEEE,2025-Dec,AC Circuits,RLC Series Circuit,1,7,1,1,4,2.5
+BEEE,2025-Dec,Magnetic Circuits,Self and Mutual Inductance,1,7,1,1,3,2.5
+BEEE,2025-Dec,Magnetic Circuits,Ferromagnetic Magnetization Characteristics,1,7,1,1,3,2.5
+BEEE,2025-Dec,Electrical Machines,DC Machine Construction,1,7,1,1,2,2.0
+BEEE,2025-Dec,Electrical Machines,Three Phase Induction Motor,1,7,1,1,5,2.5
+BEEE,2025-Dec,Electrical Machines,Transformer OC and SC Tests,1,7,1,1,5,2.5
+BEEE,2025-Dec,Basic Electronics,BJT Alpha Beta and Current Relations,1,7,0,0,1,1.0
+BEEE,2025-Dec,Digital Electronics,Flip-Flops,1,7,1,1,4,2.5
+BEEE,2025-Dec,Digital Electronics,De-Morgans Theorem,1,7,0,1,3,2.0
+BEEE,2025-Dec,Digital Electronics,Adder Circuits,1,7,0,1,3,2.0
